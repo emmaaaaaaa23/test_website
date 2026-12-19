@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T23:36:39.938Z",
+  "updatedAt": "2026-12-19T04:58:29.873Z",
   "articleCount": 120,
-  "sourceCount": 69,
+  "sourceCount": 68,
   "searchFeedCount": 7,
-  "summary": "Filtered 120 recent semiconductor stories. The strongest clusters are AI Hardware (62), Memory (30), Foundry (17). 31 stories are marked high importance because they touch policy, AI accelerators, memory supply, foundry capacity, or equipment constraints.",
+  "summary": "Filtered 120 recent semiconductor stories. The strongest clusters are AI Hardware (65), Memory (30), Foundry (16). 29 stories are marked high importance because they touch policy, AI accelerators, memory supply, foundry capacity, or equipment constraints.",
   "themes": [
     {
       "name": "AI Hardware",
-      "count": 62
+      "count": 65
     },
     {
       "name": "Memory",
@@ -15,15 +15,15 @@
     },
     {
       "name": "Foundry",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Equipment",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Policy and Supply Chain",
-      "count": 4
+      "count": 3
     }
   ],
   "highlights": [
@@ -58,6 +58,16 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
+      "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+      "source": "Tekedia",
+      "category": "AI Hardware",
+      "publishedAt": "2026-12-18T20:24:18.000Z",
+      "importance": "High",
+      "importanceScore": 15,
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
       "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
       "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
       "source": "Tom's Hardware",
@@ -76,16 +86,6 @@
       "importance": "High",
       "importanceScore": 15,
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Micron flags pressure on chip demand from export controls, China weakness",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-      "source": "Reuters",
-      "category": "Memory",
-      "publishedAt": "2026-12-17T23:39:05.000Z",
-      "importance": "High",
-      "importanceScore": 15,
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
       "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
@@ -115,8 +115,8 @@
         "ticker": "SNPS",
         "name": "Synopsys",
         "signal": "Strong watch",
-        "score": 732,
-        "rationale": "68 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+        "score": 736,
+        "rationale": "69 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
         "relatedStories": [
           {
             "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -129,9 +129,9 @@
             "source": "CNBC"
           },
           {
-            "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-            "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-            "source": "Tom's Hardware"
+            "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+            "source": "Tekedia"
           }
         ]
       },
@@ -139,7 +139,7 @@
         "ticker": "MU",
         "name": "Micron",
         "signal": "Strong watch",
-        "score": 593,
+        "score": 583,
         "rationale": "53 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
         "relatedStories": [
           {
@@ -163,8 +163,8 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "signal": "Strong watch",
-        "score": 414,
-        "rationale": "37 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+        "score": 433,
+        "rationale": "39 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
         "relatedStories": [
           {
             "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -177,9 +177,9 @@
             "source": "CNBC"
           },
           {
-            "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-            "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-            "source": "Tom's Hardware"
+            "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+            "source": "Tekedia"
           }
         ]
       },
@@ -187,8 +187,8 @@
         "ticker": "AMD",
         "name": "AMD",
         "signal": "Strong watch",
-        "score": 301,
-        "rationale": "27 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+        "score": 315,
+        "rationale": "28 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
         "relatedStories": [
           {
             "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
@@ -196,14 +196,14 @@
             "source": "CNBC"
           },
           {
+            "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+            "source": "Tekedia"
+          },
+          {
             "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
             "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
             "source": "Tom's Hardware"
-          },
-          {
-            "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-            "source": "Reuters"
           }
         ]
       },
@@ -211,8 +211,8 @@
         "ticker": "TSM",
         "name": "TSMC ADR",
         "signal": "Strong watch",
-        "score": 188,
-        "rationale": "19 related stories; strongest link: Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+        "score": 179,
+        "rationale": "18 related stories; strongest link: Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
         "relatedStories": [
           {
             "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
@@ -235,8 +235,8 @@
         "ticker": "ASML",
         "name": "ASML",
         "signal": "Strong watch",
-        "score": 79,
-        "rationale": "7 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+        "score": 67,
+        "rationale": "6 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
         "relatedStories": [
           {
             "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
@@ -249,9 +249,9 @@
             "source": "Simply Wall St"
           },
           {
-            "title": "China lifts sanctions against German company in ASML’s supply chain",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEFMZXR3RS1saDFaR3Jac3phcFZqd08zVFljT2VVQXlPb2x5NXlIenNkQ2hFeWtGX3BJdXp3TjNVXzBfOEV6bDJudmU5WU54bl9GcjEtaVhLSnpyLWoyODQ0ZzFyTFlLdmUta3M0WFNmWC1RZ0xVVFhjRktLU2Fra2p4TGFmbXdKTVc1amMzUmJfTmVQcFljVDlZQnVSYm4yOVJENlR3UU1ZY0ZKMnQ1a1ZHOEREclJwVHBTSkRoQQ?oc=5",
-            "source": "Techzine Global"
+            "title": "ASML Is at the Heart of the U.S.-China Chip War. Why the Stock Is a Winner Anyway.",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWdYTE5MMEZfV0JwUS1VdVltbG9UdEtnYjNORE1RREZaUVpmS3ZEZlo5YUxLcXJHZEF4NVBtQ0tHWjI3VzI1aUZCNF9rZVkzUmlBcDJtYVVuQ2UzcXJjRTZadjBkcFFkUjRPbU9IWkpVWWgzY1JTZDhlbmxvNFhZMzY2emo2bUx1dHhPMUpEMUc?oc=5",
+            "source": "Barron's"
           }
         ]
       }
@@ -261,8 +261,8 @@
         "ticker": "Huawei supply chain",
         "name": "Huawei-related chip supply chain",
         "signal": "Strong watch",
-        "score": 516,
-        "rationale": "47 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+        "score": 506,
+        "rationale": "46 related stories; strongest link: China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
         "relatedStories": [
           {
             "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -270,14 +270,14 @@
             "source": "Tom's Hardware"
           },
           {
+            "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+            "source": "Tekedia"
+          },
+          {
             "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
             "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
             "source": "Tom's Hardware"
-          },
-          {
-            "title": "China’s tech giants seek to cut memory orders from Samsung, SK Hynix",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11R0JoYVBtQy1Fdk5pZHJ1SkUxSEJaR3BZNTAxNUhJWmZQMlNxWnBpcWF4aVJ1RkdDRVRtOGNGSEFwcGYxQTJxaHVqV1RQczhtbkRFTWRUeDhsbjJfN3gwXzRMN2RwNlpJMXdjbW0zQVR6S1BHcVdV?oc=5",
-            "source": "KED Global"
           }
         ]
       },
@@ -285,8 +285,8 @@
         "ticker": "688256.SS",
         "name": "Cambricon",
         "signal": "Strong watch",
-        "score": 270,
-        "rationale": "24 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+        "score": 284,
+        "rationale": "25 related stories; strongest link: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
         "relatedStories": [
           {
             "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
@@ -294,14 +294,14 @@
             "source": "CNBC"
           },
           {
+            "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+            "source": "Tekedia"
+          },
+          {
             "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
             "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
             "source": "Tom's Hardware"
-          },
-          {
-            "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-            "source": "Reuters"
           }
         ]
       },
@@ -309,23 +309,23 @@
         "ticker": "688008.SS",
         "name": "Montage Technology",
         "signal": "Strong watch",
-        "score": 64,
-        "rationale": "6 related stories; strongest link: Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+        "score": 49,
+        "rationale": "5 related stories; strongest link: Samsung Is Expected to Take Back Its DRAM Crown From SK hynix",
         "relatedStories": [
           {
-            "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-            "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-            "source": "The Register"
+            "title": "Samsung Is Expected to Take Back Its DRAM Crown From SK hynix",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQTVHcFBzaHhQRHpXc183a29rM3ZDSUpMOWJPbXZBUjVYSEVJaWYyUGlSbUMyWDV4S29jVHYzd3VHbmpjN1phY1ByeUJoOXlNSzE0UzBmai1aNFZoYjFrbDFXM2xHTkdVTzJBdA?oc=5",
+            "source": "SammyGuru"
+          },
+          {
+            "title": "Samsung Electronics to Retake No. 1 Spot in Annual DRAM Revenue, SK Hynix Seen at No. 2",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNOVpHWU9nak9FOWpGTW9PZHRhY3U3S19MdE1KOEp6aWxjeFppS0ZhOVhQbXRtWnVPXzc5OUc2dnAwVlY4dkF1akJTb3ZsN0JfSlo0WQ?oc=5",
+            "source": "bloomingbit"
           },
           {
             "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
             "source": "BigGo Finance"
-          },
-          {
-            "title": "Samsung Is Expected to Take Back Its DRAM Crown From SK hynix",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQTVHcFBzaHhQRHpXc183a29rM3ZDSUpMOWJPbXZBUjVYSEVJaWYyUGlSbUMyWDV4S29jVHYzd3VHbmpjN1phY1ByeUJoOXlNSzE0UzBmai1aNFZoYjFrbDFXM2xHTkdVTzJBdA?oc=5",
-            "source": "SammyGuru"
           }
         ]
       },
@@ -333,8 +333,8 @@
         "ticker": "600584.SS",
         "name": "JCET",
         "signal": "Strong watch",
-        "score": 32,
-        "rationale": "3 related stories; strongest link: (PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+        "score": 40,
+        "rationale": "4 related stories; strongest link: (PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
         "relatedStories": [
           {
             "title": "(PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
@@ -424,6 +424,22 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
+      "title": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2NRaVg2WXc0MzlBVm9hOUJMaWp0c0RnVFFxR1lmbzlBR1RBSHBxOUYwcTJiT2dBWEpmdWl2aVFjeEhROGpwTGY3UTh2ZXlHSkNqZC1mUXJPNS13a0JTemNIT0RuNUVDQjBvUEVkaERSeXd3cDFwVTB6c0ZhbEJfZnVBSlR1SkJQeVItdHJaeWtEQ1JZc3h0TFF6dEdsX29WYTdNdkd2b2E?oc=5",
+      "summary": "US Sets Nvidia H200 as Current Ceiling for AI Chip Exports to China, Bessent Says &nbsp;&nbsp; Tekedia",
+      "publishedAt": "2026-12-18T20:24:18.000Z",
+      "source": "Tekedia",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "nvidia",
+        "ai chip"
+      ],
+      "importanceScore": 15,
+      "importance": "High",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
       "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
       "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
       "summary": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
@@ -454,22 +470,6 @@
       "importanceScore": 15,
       "importance": "High",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Micron flags pressure on chip demand from export controls, China weakness",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-      "summary": "Micron flags pressure on chip demand from export controls, China weakness &nbsp;&nbsp; Reuters",
-      "publishedAt": "2026-12-17T23:39:05.000Z",
-      "source": "Reuters",
-      "category": "Memory",
-      "keywords": [
-        "chip",
-        "micron",
-        "export control"
-      ],
-      "importanceScore": 15,
-      "importance": "High",
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
       "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
@@ -523,10 +523,10 @@
     },
     {
       "title": "Nvidia reportedly calls on customers to help comply with export controls",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTms4ZlVKRjNJdUJQS3RQSHZpZThCYXJlbkc4OHUxUEdlMFp6V1pwanVHbUw1aGNuLUF3WTBBMXA3VG9ER2F1TGxibm9vRjZ0azUxb2ZNSFpxb00zWUhPdlNjOE5sMlY4bEtsNktsc3ZWV2xJbWRJcS1fLWJZTlN5Z2pUSm1kLS1QQ2U2TFp0cUx0cnJ5cTQ3RjlKMjEzak1DTzdpVkRMN21wOVdhZDlMWWtlMWtOUUF3Q0ZGRGlmN3lLNXgwRXJKU1hneVhBSlFIalE?oc=5",
-      "summary": "Nvidia reportedly calls on customers to help comply with export controls &nbsp;&nbsp; WTOV",
-      "publishedAt": "2026-12-18T20:18:10.000Z",
-      "source": "WTOV",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMzkyc051cThsdGNmUjBkTUlJME11UGNVdnhNSVNPZFI3eTRUVWY0VUNaSkltRjhtNEpmRWloekk4Mm81Qkc5dldkeUlBMUpESVlFSEFNdmZiTzdZdVdWR3JMbTJFLXprc2kxc1o3YWpreTNoQ2pVUlkxNUNiSXBFSXJwYksxTllTc3lLUjhFeDAyZjJueW53MEk3UmdCc0FUV05va1FEMHR6OUFZTjk2ZW1fSTFZUjVCVksxeE01aVRwVGhYRUVmMm41NVpPSGJCQjdvMEhqRVBTQVJOUGE3WkVadGQyUVFJc1ZnM053?oc=5",
+      "summary": "Nvidia reportedly calls on customers to help comply with export controls &nbsp;&nbsp; WLOS",
+      "publishedAt": "2026-12-18T20:18:33.000Z",
+      "source": "WLOS",
       "category": "AI Hardware",
       "keywords": [
         "nvidia",
@@ -564,40 +564,6 @@
         "micron",
         "sk hynix",
         "samsung"
-      ],
-      "importanceScore": 13,
-      "importance": "High",
-      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
-    },
-    {
-      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-      "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-      "summary": "No wonder revenue grew 366 percent and margins were vast",
-      "publishedAt": "2026-12-18T05:24:13.000Z",
-      "source": "The Register",
-      "category": "AI Hardware",
-      "keywords": [
-        "micron",
-        "memory",
-        "dram",
-        "hbm"
-      ],
-      "importanceScore": 13,
-      "importance": "High",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkFhWVFsMW4zU1dGYjZkUkdIX2pTU1hkMEQ2N2tHREY0c3lTU3NfU2tvT3RRQk9GVFBzMWV4cGtXdE5qVUdheG9panY3M01PUzFPWGt3R0JFN2pVRWo4eW5UOXBEdG9UQTVxc3BVMnRtNWJUdU9rSGVvck1JTmJ0UklkM0lFM25NUXJiWUhrVEl4cDhVYTBsRDBoMFpiMzhYSm51b2JrbkdCakZ5UE02Z0N2RldXVF9Ib0REcA?oc=5",
-      "summary": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand &nbsp;&nbsp; Korea JoongAng Daily",
-      "publishedAt": "2026-12-18T00:20:29.000Z",
-      "source": "Korea JoongAng Daily",
-      "category": "Memory",
-      "keywords": [
-        "micron",
-        "sk hynix",
-        "samsung",
-        "nand"
       ],
       "importanceScore": 13,
       "importance": "High",
@@ -726,7 +692,7 @@
       "title": "Foxconn says Nvidia AI chips stolen in Taiwan",
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan",
       "summary": "Foxconn says Nvidia AI chips stolen in Taiwan",
-      "publishedAt": "2026-12-18T23:36:39.057Z",
+      "publishedAt": "2026-12-19T04:58:28.761Z",
       "source": "Nikkei Asia Technology",
       "category": "AI Hardware",
       "keywords": [
@@ -738,6 +704,21 @@
       "importanceScore": 12,
       "importance": "High",
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXJhMlJVbWJEYW10eGFQUTMybmdOekNxX2dFWHB0ektsU1YtaWhPNU04b3dPbnRGMTkxUWRySy1rMk9STDdaNjA1ZFZWc2h5a1dMRWVTQ0QyVFZrMDdRMExGZU9JMmNaLUg5TmhHUm15UnlkcGQ2VmxjTUpSVWVvT0o4dXY0V1lmSl9qcjZGV2ZUY19hMDVj?oc=5",
+      "summary": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test &nbsp;&nbsp; Yahoo Finance",
+      "publishedAt": "2026-12-18T23:50:29.000Z",
+      "source": "Yahoo Finance",
+      "category": "Memory",
+      "keywords": [
+        "sk hynix",
+        "memory"
+      ],
+      "importanceScore": 12,
+      "importance": "High",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "SK hynix Slips as Micron's Post-Earnings Drop and Memory Demand Worries Hit Chip Stocks",
@@ -807,23 +788,6 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
-      "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
-      "summary": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge &nbsp;&nbsp; BigGo Finance",
-      "publishedAt": "2026-12-18T02:35:00.000Z",
-      "source": "BigGo Finance",
-      "category": "Memory",
-      "keywords": [
-        "sk hynix",
-        "samsung",
-        "memory",
-        "dram"
-      ],
-      "importanceScore": 12,
-      "importance": "High",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
       "title": "Google and Amazon reportedly push Samsung, SK Hynix for lower-stack HBM options",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9POEUxNmpTSThFWGtjSUM1UmY1dmtDQUF1NjJITmJKWUJEdml1dEo2MXNsMVRHLVptbl95cDkzTWlXSUhuSHBZS0Z1bWNfYU9taGtFMmlvbFltT3paRjRJcndRaUFQSVZDVV9qU1B2QmotX25vU2c?oc=5",
       "summary": "Google and Amazon reportedly push Samsung, SK Hynix for lower-stack HBM options &nbsp;&nbsp; Crypto Briefing",
@@ -873,17 +837,16 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
-      "title": "China lifts sanctions against German company in ASML’s supply chain",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEFMZXR3RS1saDFaR3Jac3phcFZqd08zVFljT2VVQXlPb2x5NXlIenNkQ2hFeWtGX3BJdXp3TjNVXzBfOEV6bDJudmU5WU54bl9GcjEtaVhLSnpyLWoyODQ0ZzFyTFlLdmUta3M0WFNmWC1RZ0xVVFhjRktLU2Fra2p4TGFmbXdKTVc1amMzUmJfTmVQcFljVDlZQnVSYm4yOVJENlR3UU1ZY0ZKMnQ1a1ZHOEREclJwVHBTSkRoQQ?oc=5",
-      "summary": "China lifts sanctions against German company in ASML’s supply chain &nbsp;&nbsp; Techzine Global",
-      "publishedAt": "2026-12-14T09:39:44.000Z",
-      "source": "Techzine Global",
-      "category": "Equipment",
+      "title": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNXJGRnlXcjkzLW03RDNDTWhMRDQzYmRxRDVGTlpqMTZnQUw0aHdzQWo1eTBfUTViMFBGeEljbDNqVzRSZVVnZ0dtbDRqbkhsb1RJaVhNREFxR0gtSXdDdnhfTFBBLWtFLXBLaHdlRi1VRmJKNTQxcA?oc=5",
+      "summary": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers &nbsp;&nbsp; I/O Fund",
+      "publishedAt": "2026-12-12T15:32:32.000Z",
+      "source": "I/O Fund",
+      "category": "AI Hardware",
       "keywords": [
-        "asml",
-        "supply chain",
-        "sanction",
-        "sanctions"
+        "chip",
+        "ai chip",
+        "export control"
       ],
       "importanceScore": 12,
       "importance": "High",
@@ -952,7 +915,7 @@
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5",
       "summary": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet &nbsp;&nbsp; CNBC",
       "publishedAt": "2026-12-18T12:30:01.000Z",
       "source": "CNBC",
@@ -996,20 +959,21 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Hon Hai Subsidiary Ingrasys Hit by Insider Chip Theft; Nearly 100 Nvidia Chips Suspected of Flowing to China and Hong Kong, Suspects Fired",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NXJ0ZlphaFZaZEpmQVRmQjM5REpBLXA2VjllUDhSZm1fbzVSamZCUGUwX2ZWVUFjU2E5blB6ZGVET0pWS0hqcHJUOW1PeTlNVThRRjhSUTBHZk1uNHBpYkVPVjVWaU0xTFo1dm9OS0VaTUJTRXc?oc=5",
-      "summary": "Hon Hai Subsidiary Ingrasys Hit by Insider Chip Theft; Nearly 100 Nvidia Chips Suspected of Flowing to China and Hong Kong, Suspects Fired &nbsp;&nbsp; BigGo Finance",
-      "publishedAt": "2026-12-18T01:25:00.000Z",
-      "source": "BigGo Finance",
-      "category": "AI Hardware",
+      "title": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkFhWVFsMW4zU1dGYjZkUkdIX2pTU1hkMEQ2N2tHREY0c3lTU3NfU2tvT3RRQk9GVFBzMWV4cGtXdE5qVUdheG9panY3M01PUzFPWGt3R0JFN2pVRWo4eW5UOXBEdG9UQTVxc3BVMnRtNWJUdU9rSGVvck1JTmJ0UklkM0lFM25NUXJiWUhrVEl4cDhVYTBsRDBoMFpiMzhYSm51b2JrbkdCakZ5UE02Z0N2RldXVF9Ib0REcA?oc=5",
+      "summary": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand &nbsp;&nbsp; Korea JoongAng Daily",
+      "publishedAt": "2026-12-18T00:20:29.000Z",
+      "source": "Korea JoongAng Daily",
+      "category": "Memory",
       "keywords": [
-        "chip",
-        "chips",
-        "nvidia"
+        "micron",
+        "sk hynix",
+        "samsung",
+        "nand"
       ],
       "importanceScore": 11,
       "importance": "Medium",
-      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
+      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
     },
     {
       "title": "US tightens export controls on chip design software tied to TSMC’s A16 node",
@@ -1144,23 +1108,6 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Can the US stop Nvidia's AI chips reaching China?",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2o4MmFqY1pubjJoTzd2cHBvdzN4WWdBMUZZRVFJVDdfOEVXVjl2N1cyajBYazlOSXRSOUhMQ0RUdTd2SVE0ckI1LUtmSElIaXFJUlJ2QmFtX3pOWWFUejRhVE5hYjk0eGVSSHZlcFJjejNFT1Zwb0pDaUtzVmVUd1VyaFNUdGRVUFp3d3pOSVdFZGwxT252TF9SWHFtVjlj?oc=5",
-      "summary": "Can the US stop Nvidia's AI chips reaching China? &nbsp;&nbsp; Nieuwskoerier.nl",
-      "publishedAt": "2026-12-15T10:43:00.000Z",
-      "source": "Nieuwskoerier.nl",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "chips",
-        "nvidia",
-        "ai chip"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
       "title": "Nvidia pauses China shipments of AI chips that meet US export rules, Reuters reports",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sUlZKNGptbVRjWlI4Ul9aNEdVbnl1SFQwd0VGa2pqeHJHbm1OM1BJaWZaaEtzbHByUVM0eVNaZHJKZDNub0ZzaTc4Nlk4R0NZV3c?oc=5",
       "summary": "Nvidia pauses China shipments of AI chips that meet US export rules, Reuters reports &nbsp;&nbsp; Digg",
@@ -1259,6 +1206,21 @@
       "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
     },
     {
+      "title": "SK Hynix Sinks 6% as Micron CEO Cites “Factors Impacting Our Demand Outlook”",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVhDUDVCSjJTbEhoNXRHdFZmSHJkd2JIXzBlRVpMWktmZzBabEdkM3RSdklDYzRFbjdYRnZxY3dSazZmcjNMS2lKUk83SmVfS3p6eVIwQjkzX3VwSktRWWllMTJyYVFINHpyWEpSYkxvTk9obnQ5WXdBUnladXlyVUsxYWlJTVdveERISXlCYnlJUQ?oc=5",
+      "summary": "SK Hynix Sinks 6% as Micron CEO Cites “Factors Impacting Our Demand Outlook” &nbsp;&nbsp; Yahoo Finance",
+      "publishedAt": "2026-12-18T14:57:25.000Z",
+      "source": "Yahoo Finance",
+      "category": "Memory",
+      "keywords": [
+        "micron",
+        "sk hynix"
+      ],
+      "importanceScore": 10,
+      "importance": "Medium",
+      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
+    },
+    {
       "title": "Samsung lifts Texas chip bet to $133B as SK Hynix weighs US move",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQandmUHFrYUJMMW9ybzZLbmZiMnh0YXEwQTF4dXo2T3hPZjkxS2lVUVlmQXNJQXp3eS1FWlcyV0dFc1lGcUkzWWxCS05EQTZjOVJvM05ibEtvMURvM2JOeVJLNXZMN05janM5Z1J5VHdmX1ZBQTBWa25VZy1DZWZucno3V3JFUEcybGdiTjV2S3FHeXdheU5BRHNUNHE2QQ?oc=5",
       "summary": "Samsung lifts Texas chip bet to $133B as SK Hynix weighs US move &nbsp;&nbsp; Dealroom",
@@ -1289,6 +1251,23 @@
       "importanceScore": 10,
       "importance": "Medium",
       "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
+    },
+    {
+      "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
+      "summary": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge &nbsp;&nbsp; BigGo Finance",
+      "publishedAt": "2026-12-18T02:35:00.000Z",
+      "source": "BigGo Finance",
+      "category": "Memory",
+      "keywords": [
+        "sk hynix",
+        "samsung",
+        "memory",
+        "dram"
+      ],
+      "importanceScore": 10,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability",
@@ -1553,21 +1532,6 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUhvOUZ5U0xhb0tiMy01N0JDZUVVeW1uNV82SjFlRVVLTEh6TlJxYVlXbE5YX2dkX3pxbm15LTc2NEl4bkhGVjlrbHZ6bnFmZXBESkxXVlA1MzJGRWM0bnFGdHpQTDZKT2lHd0MtN2RESHhXZWx4enpaSzNoVmY5cGh5aHBGVDBCVjVLang1Y0I0UUV1cHpUbA?oc=5",
-      "summary": "Lutnick Misleads on Chip Export Controls in Senate Hearing &nbsp;&nbsp; FactCheck.org",
-      "publishedAt": "2026-12-18T17:08:46.000Z",
-      "source": "FactCheck.org",
-      "category": "Policy and Supply Chain",
-      "keywords": [
-        "chip",
-        "export control"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
-    },
-    {
       "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit.",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdHZyZXFOSDcxRUNPYWRwOWtsZUhkUzFLUWJxeVkxUU1BMHpQZEVhN3dBTTAxS0ttU25lQnR0LXBBbzJJS0dOVXdDVWZZUV9rNmhfNzZCREUwYVJ0WElHTmY2S3FiQmxYQlRhTW1oeXliMk15ZmJlZDh4RVVMT0J2M203SVBXWmhTVnlOZEtuM2dtVWpmSUNEZVFrTGtpcXpEcmdmTklRU042dm9tSVYzbDA5NWloYWUzODhGbFZnZE5wYS1UT0djYnVfaFozWV94WjdyZFNpRTZBUXRPTkJkT2JleE9Xb2c?oc=5",
       "summary": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit. &nbsp;&nbsp; 24/7 Wall St.",
@@ -1614,19 +1578,20 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "What Is SK Hynix (NasdaqGS:SKHY) Building With Its New AI Memory Platform?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWFwVDBQOHotRlBSMWlPQ1lzUjFDRXVha2l5eGo5MmtnLVpzWktZdmtEMzZWcFRLbHU4RGlWUzFGQjk2TTBjNm55T19ESWxDdTE4LWZXMzJVNGRZQUZxRUhuTXZMM3Q5X1BiU2JTNDFyRnQ4cjN4SE5MUWpaeGRGbGFLcVRiUUw4Q2I4ZFBXZXp6NlhQeTZvQ0c5aw?oc=5",
-      "summary": "What Is SK Hynix (NasdaqGS:SKHY) Building With Its New AI Memory Platform? &nbsp;&nbsp; Yahoo Finance",
-      "publishedAt": "2026-12-18T01:17:00.000Z",
-      "source": "Yahoo Finance",
-      "category": "Memory",
+      "title": "Hon Hai Subsidiary Ingrasys Hit by Insider Chip Theft; Nearly 100 Nvidia Chips Suspected of Flowing to China and Hong Kong, Suspects Fired",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NXJ0ZlphaFZaZEpmQVRmQjM5REpBLXA2VjllUDhSZm1fbzVSamZCUGUwX2ZWVUFjU2E5blB6ZGVET0pWS0hqcHJUOW1PeTlNVThRRjhSUTBHZk1uNHBpYkVPVjVWaU0xTFo1dm9OS0VaTUJTRXc?oc=5",
+      "summary": "Hon Hai Subsidiary Ingrasys Hit by Insider Chip Theft; Nearly 100 Nvidia Chips Suspected of Flowing to China and Hong Kong, Suspects Fired &nbsp;&nbsp; BigGo Finance",
+      "publishedAt": "2026-12-18T01:25:00.000Z",
+      "source": "BigGo Finance",
+      "category": "AI Hardware",
       "keywords": [
-        "sk hynix",
-        "memory"
+        "chip",
+        "chips",
+        "nvidia"
       ],
       "importanceScore": 9,
       "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     },
     {
       "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
@@ -1662,9 +1627,9 @@
     {
       "title": "How Smuggling Nvidia Chips Into China Actually Works",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVcxU0VKWUtRUVVtck8teWRUVXRCcFhRSmd0bFhNM1o3SURHYlVqdFRYd1NUa2YtQlF5NHlKUFRmVFotYlkzdWpNcS1fQ1k1OEFTZHJLeHV0SjM0N29RYnFPV3pPbjY4dF9FbDAwd1Zqa3pYTklyYUlLbW95RUpadEJFRURnaHNSTi1lVEVJQzFqdU94RXlOc3JNRFE?oc=5",
-      "summary": "How Smuggling Nvidia Chips Into China Actually Works &nbsp;&nbsp; Bloomberg.com",
+      "summary": "How Smuggling Nvidia Chips Into China Actually Works &nbsp;&nbsp; Bloomberg",
       "publishedAt": "2026-12-17T22:20:00.000Z",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "category": "AI Hardware",
       "keywords": [
         "chip",
@@ -1738,21 +1703,6 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
-      "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
-      "summary": "Let them eat CUDA",
-      "publishedAt": "2026-12-17T19:49:13.000Z",
-      "source": "The Register",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "ai chip"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
       "title": "Memory Drives Chip-Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. Micron’s Supply Isn’t Runaway Yet",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdlhMbTB0aDkzQ0xyVlpoVWJpMjhQQXVnc191c1ctSkphS2o5U0Q4enZsZThoVkxISHo4TFBad21KSzJHTDVERzZ6MGNBNmRHODd4MjNfWmVINjc0WkhTaEI1cnIwb0RwSkFvTDJKaHY4REpFTTJSSllZRjlCU01nOHhGVVc2OFF5Tk5MS1Q0bW1aSXl4dS00WVpGY3ZtcTRXbkxCbmtxWElxMjc1RmEwWm5hNzZoWUYtMXZ5eVcwaFp1OEtnbDFGaXB2UFFxMy04Ti10NFduemNpcU9wd2FhM3JTbEpzNDRFOXZhWnpiMGNWU016NUFmZlFyRWs?oc=5",
       "summary": "Memory Drives Chip-Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. Micron’s Supply Isn’t Runaway Yet &nbsp;&nbsp; TIKR.com",
@@ -1799,19 +1749,19 @@
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "Samsung Expands Texas Investment to KRW 180 Trillion as TSMC Plans Nearby Plant",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMejhvODgyRFcyaE9sRVBNS3gyVlVOX2ZGRkoxbEpTYmpZYjVucXA2QV9TN3dTbzNDTmdvQ1JERlNwT1dHVWE5SHVTYUVaZnVIVEYyQkRsdjNmWWpH?oc=5",
-      "summary": "Samsung Expands Texas Investment to KRW 180 Trillion as TSMC Plans Nearby Plant &nbsp;&nbsp; 국민일보",
-      "publishedAt": "2026-12-17T15:19:00.000Z",
-      "source": "국민일보",
-      "category": "Foundry",
+      "title": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFRObTFSdGdEeGtWRkhoZjZ0OHNPTi1aWnJhclpkdnV4TnBqVDMzLWw5TVQzTzB5WDR4NlZWVHJKa2RqUjVvX1ZHVG9PQUc5UmVjMGcyVE1OcnJnMjB6ZGMwUVg3YlVCMFM3Y2hPbVJrTVlQejFBeW53bjhVeTN1ampTMXFCdzBKTVRHNGYtenBzOUtoSThoamJVNHp5WnNI?oc=5",
+      "summary": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY) &nbsp;&nbsp; Yahoo Finance",
+      "publishedAt": "2026-12-17T16:30:48.000Z",
+      "source": "Yahoo Finance",
+      "category": "AI Hardware",
       "keywords": [
-        "tsmc",
-        "samsung"
+        "sk hynix",
+        "hbm"
       ],
       "importanceScore": 9,
       "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
@@ -2019,6 +1969,21 @@
       "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
     },
     {
+      "title": "Trump Tells Xi He’s Willing to Expand US Chip Exports to China Amid Nvidia Controversy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWi1XV1p4dC1tXzUyQ2tYdnlqanFVN1lsbkVfdW5FRjRFLWRJWjhkQ203LV94T2ZnVzFaLXdDajVRUHpIbnpGMjhwVG9aQVIwc3RrVVFrbTRRRDN6b05DRE9xYUVhbUVZSWNoWFhZcFlOS1FpQ0tvY091UE9hVDV6NWdmQ3RKMXNwRVA1NlVuOXBoUFNwaDhYWXp4Ukd2WW95bmY5WUs4S0hrOFBKNTdF?oc=5",
+      "summary": "Trump Tells Xi He’s Willing to Expand US Chip Exports to China Amid Nvidia Controversy &nbsp;&nbsp; Tekedia",
+      "publishedAt": "2026-12-16T21:08:09.000Z",
+      "source": "Tekedia",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "nvidia"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
+    },
+    {
       "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
       "summary": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector &nbsp;&nbsp; Yahoo Finance",
@@ -2102,21 +2067,6 @@
       "summary": "Hawley introduces bill to ban AI chip exports to China, citing national security &nbsp;&nbsp; scanx.trade",
       "publishedAt": "2026-12-16T04:58:46.000Z",
       "source": "scanx.trade",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "ai chip"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
-      "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaS0talIwT1lkaktsdTJNMC1uSDdERXF6ZWFlbTkzWnNDcnBQeHpfYkloa0c1TWJoVVhQS3ZWZFpuZlZuWGJlZFVXSnRzTkdhVDZpTjZmSkM2d0RIUERmTk1XSW5uWGNDeW5CWWpkY3htVEJZaUx0VjBmZmxyUFNyVUg2S2dGV0Y3c2lfT2RMU1VxMHY4bk9qLUFLSHRfYk1WUmRqenY2cTFheTBLcXVRT1ZB?oc=5",
-      "summary": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China &nbsp;&nbsp; PBS",
-      "publishedAt": "2026-12-15T23:40:49.000Z",
-      "source": "PBS",
       "category": "AI Hardware",
       "keywords": [
         "chip",
@@ -2257,7 +2207,7 @@
       "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
       "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
       "summary": "Asian shares gain after Nvidia powers rise in US tech stocks",
-      "publishedAt": "2026-12-18T23:36:39.057Z",
+      "publishedAt": "2026-12-19T04:58:28.761Z",
       "source": "Nikkei Asia Technology",
       "category": "AI Hardware",
       "keywords": [
@@ -2295,6 +2245,51 @@
       "importanceScore": 8,
       "importance": "Medium",
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "MediaTek invests in TYLsemi to support AI chiplet ecosystem",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENQZ3g5c2pTUHg1SlFCTmZvbkp0Mzd6aGZUNkRTNmpfOWZOSmUtRVdCQTJJUmk0R3pWUk15cGJQTDJYekwyZmswNDdCWFlKcTVIenQ0MWVhOEpWRng5bzNoQ3BSaDVZYmVOU1NnLXBEaldfVUJRS1R1STBHZkM4d3FHMG9oT05TSVpqdl8xd3Y0MklDN3lTbTFicTM3c2kyUU9pTkRvUHMyTkNCQktISmJ3YUpZU2VRclhQVFNBWDBLbDNlczJnVklleFV1WlpxajdTQ0Z3ONIB3AFBVV95cUxOY3hDdWxaX1BJOEhObjBLQXUzWEJYQnJyRHkzc0hvMDNIRkJEYjgtclVVSENiWktvTDVLVWNpM3NYYmE3Vl9SdGNkRjhQbVI4bHN3ZTdaZEQ4SFFqdjdfR3BObEN6eDZfQnFLNFlaUi1DcDVHWDlWWHZrVlhURVlyTGlnT2JkOHl5aUxQbGpXYlNPajVvZ1VCWnNmMUpjTG0tU3NUU1YzcnU0cTg0WlJsay1taXZPQS1kT2RQaFhyLXZlVDdZa3A0UnhzTjRmNFVtc1VVNFE1YXJxS0xj?oc=5",
+      "summary": "MediaTek invests in TYLsemi to support AI chiplet ecosystem &nbsp;&nbsp; electronics.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-18T18:06:54.000Z",
+      "source": "electronics.economictimes.indiatimes.com",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "ai chip"
+      ],
+      "importanceScore": 8,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "US Eyes Remote Kill Switch for AI Chips in Export Crackdown",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXy0yWkppUUJhMXo3UmdGVFVxOFRmRy1OdWJnNlRMZ3AxVml0TDdaSU5aeTg3RWJielN6U3BiRnpZLTV4bjE5V2dzYlZXbVNqM0NGSk1qdTFZaXJGazZGQ1RwZE1WMTl1NVR4cjNIOFhUZnUzaVBHc2x6Wm13eE9RMzJPcm95QXd0eC1yZnNLWHF0d0c2ZGRF?oc=5",
+      "summary": "US Eyes Remote Kill Switch for AI Chips in Export Crackdown &nbsp;&nbsp; The Tech Buzz",
+      "publishedAt": "2026-12-18T17:03:08.000Z",
+      "source": "The Tech Buzz",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "chips",
+        "ai chip"
+      ],
+      "importanceScore": 8,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
+      "summary": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
+      "publishedAt": "2026-12-18T16:20:00.000Z",
+      "source": "Tom's Hardware",
+      "category": "AI Hardware",
+      "keywords": [
+        "nvidia"
+      ],
+      "importanceScore": 8,
+      "importance": "Medium",
+      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     }
   ]
 }
