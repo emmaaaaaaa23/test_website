@@ -1,13 +1,17 @@
 {
-  "updatedAt": "2026-12-30T06:04:06.991Z",
+  "updatedAt": "2026-12-30T14:08:25.822Z",
   "articleCount": 120,
-  "sourceCount": 75,
+  "sourceCount": 68,
   "searchFeedCount": 7,
-  "summary": "Filtered 120 recent semiconductor stories. The strongest clusters are AI Hardware (93), Memory (12), Foundry (9). 36 stories are marked high importance because they touch policy, AI accelerators, memory supply, foundry capacity, or equipment constraints.",
+  "summary": "Filtered 120 recent semiconductor stories. The strongest clusters are AI Hardware (85), Equipment (15), Memory (12). 40 stories are marked high importance because they touch policy, AI accelerators, memory supply, foundry capacity, or equipment constraints.",
   "themes": [
     {
       "name": "AI Hardware",
-      "count": 93
+      "count": 85
+    },
+    {
+      "name": "Equipment",
+      "count": 15
     },
     {
       "name": "Memory",
@@ -15,26 +19,22 @@
     },
     {
       "name": "Foundry",
-      "count": 9
-    },
-    {
-      "name": "Equipment",
-      "count": 4
+      "count": 7
     },
     {
       "name": "Policy and Supply Chain",
-      "count": 2
+      "count": 1
     }
   ],
   "highlights": [
     {
-      "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-      "source": "International Business Times Australia",
+      "title": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5",
+      "source": "TrendForce",
       "category": "AI Hardware",
-      "publishedAt": "2026-12-28T08:38:38.000Z",
+      "publishedAt": "2026-12-30T07:02:43.000Z",
       "importance": "High",
-      "importanceScore": 20,
+      "importanceScore": 17,
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
@@ -45,6 +45,16 @@
       "publishedAt": "2026-12-29T18:48:00.000Z",
       "importance": "High",
       "importanceScore": 17,
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+      "source": "Barron's",
+      "category": "Equipment",
+      "publishedAt": "2026-12-30T11:31:00.000Z",
+      "importance": "High",
+      "importanceScore": 16,
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
@@ -96,16 +106,6 @@
       "importance": "High",
       "importanceScore": 15,
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
-    },
-    {
-      "title": "Counterpoint’s 2027 HBM Forecast Moves 9 Points From SK Hynix to Samsung. Micron’s Slice Comes Through Untouched",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0Y4NExBaXpwUGY1Y1JqYjBGUWczemJXRE5nYTYyWkV1eW1QWUR6RS1kZzZrQS1IYVVFQTZKdjBKclVvdG42eGs0b0EzUGIyckNuU0RhU3dnTENQaUFYNXNFVFdSSWNqQTMzZElrbFY0OVFxNFR2Z3J0VWhFNUVKMVlTUDFwV1hJS1lmeDRxbWhibmtlaTgxSlVnZUJSMnViVHIwUzVaUWtzV0FuWDJ3R24tU3hSdEdlMTBoeVVHUWc2ODItb0Nod3JjZjVzZy1x?oc=5",
-      "source": "TIKR.com",
-      "category": "AI Hardware",
-      "publishedAt": "2026-12-28T15:00:44.000Z",
-      "importance": "High",
-      "importanceScore": 15,
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     }
   ],
   "marketSignals": {
@@ -115,13 +115,13 @@
         "ticker": "MU",
         "name": "Micron",
         "signal": "Strong watch",
-        "score": 822,
-        "rationale": "72 related stories; strongest link: SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+        "score": 770,
+        "rationale": "66 related stories; strongest link: [News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
         "relatedStories": [
           {
-            "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-            "source": "International Business Times Australia"
+            "title": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5",
+            "source": "TrendForce"
           },
           {
             "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
@@ -129,9 +129,9 @@
             "source": "24/7 Wall St."
           },
           {
-            "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
-            "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQaktjVmZ5UUo1aGNZMVdfcGxTZ3FmVTktcFg4dkFYa2FrR1hKaThaOHpUX3BjWGJiQmV5NlB6RXFSLVV3OGRNUTdBS0tBTjBIeXJOSjlQbFhja2ZUUlI0aHplUnRwdDZvYXc1M20tSGNmMEtUdVpoYXVCREx4cGZvYkJxRWxCWlNnR1ZSYXRKMTUtbFJyZnRqNWVOTGpWX0k3RVhjMDBHdHB0ZjlIb2habXdKRXNRX3ptVjM4SVpuRmJBR3ZTenpvVmY2OFprbGFJbXNjODQ4LWRibVFMenV5N21jYXduUllRVGFOdFYzcGZWcWVMTERnZGQyUmF1MGUxbDNSay00N01VY1hva2x0S005NHdGX3E0N3B1OWtzMy1XRWtveTB6VFZGLVRXM1VUT0E?oc=5",
-            "source": "Tom's Hardware"
+            "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+            "source": "Barron's"
           }
         ]
       },
@@ -139,13 +139,13 @@
         "ticker": "SNPS",
         "name": "Synopsys",
         "signal": "Strong watch",
-        "score": 632,
-        "rationale": "58 related stories; strongest link: SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+        "score": 625,
+        "rationale": "57 related stories; strongest link: Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
         "relatedStories": [
           {
-            "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-            "source": "International Business Times Australia"
+            "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+            "source": "Barron's"
           },
           {
             "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
@@ -163,14 +163,9 @@
         "ticker": "AMD",
         "name": "AMD",
         "signal": "Strong watch",
-        "score": 390,
-        "rationale": "35 related stories; strongest link: SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+        "score": 391,
+        "rationale": "36 related stories; strongest link: SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
         "relatedStories": [
-          {
-            "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-            "source": "International Business Times Australia"
-          },
           {
             "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
             "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQaktjVmZ5UUo1aGNZMVdfcGxTZ3FmVTktcFg4dkFYa2FrR1hKaThaOHpUX3BjWGJiQmV5NlB6RXFSLVV3OGRNUTdBS0tBTjBIeXJOSjlQbFhja2ZUUlI0aHplUnRwdDZvYXc1M20tSGNmMEtUdVpoYXVCREx4cGZvYkJxRWxCWlNnR1ZSYXRKMTUtbFJyZnRqNWVOTGpWX0k3RVhjMDBHdHB0ZjlIb2habXdKRXNRX3ptVjM4SVpuRmJBR3ZTenpvVmY2OFprbGFJbXNjODQ4LWRibVFMenV5N21jYXduUllRVGFOdFYzcGZWcWVMTERnZGQyUmF1MGUxbDNSay00N01VY1hva2x0S005NHdGX3E0N3B1OWtzMy1XRWtveTB6VFZGLVRXM1VUT0E?oc=5",
@@ -180,6 +175,11 @@
             "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
             "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
             "source": "Tom's Hardware"
+          },
+          {
+            "title": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5",
+            "source": "Simply Wall St"
           }
         ]
       },
@@ -187,14 +187,9 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "signal": "Strong watch",
-        "score": 302,
-        "rationale": "27 related stories; strongest link: SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+        "score": 247,
+        "rationale": "23 related stories; strongest link: U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
         "relatedStories": [
-          {
-            "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-            "source": "International Business Times Australia"
-          },
           {
             "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
             "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
@@ -204,6 +199,11 @@
             "title": "A 33x Efficiency Gain Without NVIDIA’s CUDA Chokehold: A New ‘GPNPU’ Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL",
             "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0tSU3B6RnI4cWI0Z01qLWRwQlA3elZNV2xNdkVoWjNBYmd3MUNxRHRyX3JHWHZVR3FvM1Vzc3VXel9CaGk1Q3Axa1RUNlJGTnR6ckNGaTFqbWpKbDdULTdIR1lLeEtxTzNRbWwwdnBnaUx3cmNXeHBpUk5qMFpGRWdjS0VnR0Vpd3JPRC05cS1RSzYxRDYxMDhGZjA5ZThVYzFXYnBGc2NTTC1oNmRHZ1ZLT0pvZlg2RHZGWVBtekVCNkxOclROUV9neDhnSGVuSmdXZEE2VWgyd9IB3wFBVV95cUxOQkQ4OFo2Yy1uLWotWjJoVC1HU3k0bXdPaEZINXh3cTctVmNQZ3pCUUktZ2w5aGs2T0FCdk14dmx2ME9wd1hCR1RaamdsYnpGOUcyd2R4dHBBUXJGTDJJSGZzVGlRTU5udkNRd2R0NHl4Zlc5US1VV2dsOWxpV3BUaGI0M1gteVZKSGh1NElnR0ZTMkFzSU9nXzkxa3hIc0xoTExaaVlHbnJrSGdPWHpHa3UxM0ZIWWhKQTJOM3FDMEJVdTZPWXpPWU90a3VROGliVnRYS01NVXl1aGMweTFZ?oc=5",
             "source": "Wccftech"
+          },
+          {
+            "title": "Omdia: HBM Demand Is Less Dependent on Nvidia as Samsung, SK Hynix Rivalry Intensifies",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2Q2cmxLMWtDNVc3RGo0UF9obEY2UkJfMlYwQjFIOEZLcXNGU21jYzNRckRnYjhnUjFEN2tGUFdnaEtHd2hrYXU3Umg1VlJFVjBMMDVUcVBmeVBIQnRMODRCV1g4TWlYM3ZSQmNhQVFkNVp3Mkt6cjJJaGVXYUV4MDVoQjM5SlFFUG5CZU0xMmpPQWNvWG5UczhOdkY0czNiUTNLNnYzYWN2dnh5aThHMlBlakc3NTF6V2xYaGtDdUJRZm9IbHdEbHFDZTk5TlNzU3YzMjJESTdDT3dhUG5vcg?oc=5",
+            "source": "TradingView"
           }
         ]
       },
@@ -211,23 +211,23 @@
         "ticker": "ASML",
         "name": "ASML",
         "signal": "Strong watch",
-        "score": 108,
-        "rationale": "10 related stories; strongest link: AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
+        "score": 209,
+        "rationale": "18 related stories; strongest link: Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
         "relatedStories": [
+          {
+            "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+            "source": "Barron's"
+          },
           {
             "title": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
             "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5",
             "source": "Simply Wall St"
           },
           {
-            "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
-            "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
-            "source": "Tom's Hardware"
-          },
-          {
-            "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
-            "source": "CNBC"
+            "title": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0tMR2NuUVpiZG9uTUNTMmZHY3BpUkw2WG5UVDhVZEtXeEhodnphUVJEWFo4TDJWcjQwWmtTTVlfOVFEcWtldmFfeTFCSnVvdWFZQ2R4cVJySk9aQ3hDbHhDRjIycEpzZlp5bW1UcHFYd3BaSlVja29JZ3VPdTJ2YU9fSWhsZ0xXRHdtekdJNURJYnFFWkVhV05Tb3B0RFdfRFFFLWo1MElPQUJo?oc=5",
+            "source": "Invezz"
           }
         ]
       },
@@ -235,23 +235,23 @@
         "ticker": "TSM",
         "name": "TSMC ADR",
         "signal": "Strong watch",
-        "score": 106,
-        "rationale": "10 related stories; strongest link: Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
+        "score": 118,
+        "rationale": "11 related stories; strongest link: AI Chip Boom Lifts Foundry 2.0 Revenue 31.5% as TSMC Grabs 43%, Samsung 4%",
         "relatedStories": [
-          {
-            "title": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnlGM2MxSFp3YUQyU3FweFZzWV9mTkZXN1VKeFgtQUl2bm9RNlZtV1lnc3ZIczBXWTRsRGF4eFRLY1cxNWtfS0NPRmFsLU4ydERjSmREampXYXg0a045di1nUnc1ZXBnZTFvR0U2WWdId3FoTDZGOTc0SWRwblZrNXV6WGFtSnB1TkNiZDBPdTMwOVNUOGotdmNVc1JwNWZ0S0d4MFVtOFNVRnZJQlJDS25mbUFYOWs?oc=5",
-            "source": "Manufacturing Digital"
-          },
           {
             "title": "AI Chip Boom Lifts Foundry 2.0 Revenue 31.5% as TSMC Grabs 43%, Samsung 4%",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1teFZXTWc1cU80T2FIMkZGQVJUQTMyQVZjcFlmLXFSWHJsUWZ5d1otdW92NDYtU0hZdGNMTUhaSV9jODctTmlwckZ3dnhrUWFqVVlrN254a3UtY1pZUVpyTktwXzJXV290Sm16Q0k4cllQVE9QZXc?oc=5",
             "source": "BigGo Finance"
           },
           {
-            "title": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2JLaHlBNEdjVnctdTFlYW9uVXdpdGhnS0loa0pha2haUkJXcm5BZW1icVNHYURRUFB1ZXUzWTBNV2doTjhUSGVSOUxQYmk2MFJQbGVPTWhqaXBySlBrSzYzZVZ4TnJpVm9FeEwyVXl5VndlYW9OLUloVDI1TXpwZHFXekFyRjgxRG9VUkE5blhJOGM?oc=5",
-            "source": "shattered.io"
+            "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREw4ZXhCQUxGb1JoS2xrdEZrc0Q3LXl1UUEtU0RSLWZBM25tNmRFeGxLZGI4XzlxWGpxTG8zYVd4SklCaTlLR0c0TERrQXBkcG1POEdBUEFnZlRSakVlT3ZrU0xsWXBBYnZZU1dfd1EzQXMxcXlsTWtwSUo5dF9IOHFMQ19tR282a3c?oc=5",
+            "source": "digitimes"
+          },
+          {
+            "title": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnlGM2MxSFp3YUQyU3FweFZzWV9mTkZXN1VKeFgtQUl2bm9RNlZtV1lnc3ZIczBXWTRsRGF4eFRLY1cxNWtfS0NPRmFsLU4ydERjSmREampXYXg0a045di1nUnc1ZXBnZTFvR0U2WWdId3FoTDZGOTc0SWRwblZrNXV6WGFtSnB1TkNiZDBPdTMwOVNUOGotdmNVc1JwNWZ0S0d4MFVtOFNVRnZJQlJDS25mbUFYOWs?oc=5",
+            "source": "Manufacturing Digital"
           }
         ]
       }
@@ -261,14 +261,9 @@
         "ticker": "688256.SS",
         "name": "Cambricon",
         "signal": "Strong watch",
-        "score": 340,
-        "rationale": "30 related stories; strongest link: SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+        "score": 352,
+        "rationale": "32 related stories; strongest link: SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
         "relatedStories": [
-          {
-            "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-            "source": "International Business Times Australia"
-          },
           {
             "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
             "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQaktjVmZ5UUo1aGNZMVdfcGxTZ3FmVTktcFg4dkFYa2FrR1hKaThaOHpUX3BjWGJiQmV5NlB6RXFSLVV3OGRNUTdBS0tBTjBIeXJOSjlQbFhja2ZUUlI0aHplUnRwdDZvYXc1M20tSGNmMEtUdVpoYXVCREx4cGZvYkJxRWxCWlNnR1ZSYXRKMTUtbFJyZnRqNWVOTGpWX0k3RVhjMDBHdHB0ZjlIb2habXdKRXNRX3ptVjM4SVpuRmJBR3ZTenpvVmY2OFprbGFJbXNjODQ4LWRibVFMenV5N21jYXduUllRVGFOdFYzcGZWcWVMTERnZGQyUmF1MGUxbDNSay00N01VY1hva2x0S005NHdGX3E0N3B1OWtzMy1XRWtveTB6VFZGLVRXM1VUT0E?oc=5",
@@ -278,6 +273,11 @@
             "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
             "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
             "source": "Tom's Hardware"
+          },
+          {
+            "title": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5",
+            "source": "Simply Wall St"
           }
         ]
       },
@@ -285,8 +285,8 @@
         "ticker": "Huawei supply chain",
         "name": "Huawei-related chip supply chain",
         "signal": "Strong watch",
-        "score": 292,
-        "rationale": "28 related stories; strongest link: SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
+        "score": 265,
+        "rationale": "25 related stories; strongest link: SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
         "relatedStories": [
           {
             "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
@@ -309,9 +309,14 @@
         "ticker": "688008.SS",
         "name": "Montage Technology",
         "signal": "Strong watch",
-        "score": 103,
-        "rationale": "9 related stories; strongest link: SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+        "score": 134,
+        "rationale": "11 related stories; strongest link: [News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
         "relatedStories": [
+          {
+            "title": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5",
+            "source": "TrendForce"
+          },
           {
             "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
             "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQaktjVmZ5UUo1aGNZMVdfcGxTZ3FmVTktcFg4dkFYa2FrR1hKaThaOHpUX3BjWGJiQmV5NlB6RXFSLVV3OGRNUTdBS0tBTjBIeXJOSjlQbFhja2ZUUlI0aHplUnRwdDZvYXc1M20tSGNmMEtUdVpoYXVCREx4cGZvYkJxRWxCWlNnR1ZSYXRKMTUtbFJyZnRqNWVOTGpWX0k3RVhjMDBHdHB0ZjlIb2habXdKRXNRX3ptVjM4SVpuRmJBR3ZTenpvVmY2OFprbGFJbXNjODQ4LWRibVFMenV5N21jYXduUllRVGFOdFYzcGZWcWVMTERnZGQyUmF1MGUxbDNSay00N01VY1hva2x0S005NHdGX3E0N3B1OWtzMy1XRWtveTB6VFZGLVRXM1VUT0E?oc=5",
@@ -321,25 +326,25 @@
             "title": "SK Hynix Finalizes sHBM Naming, to Roll Out 3D-Stacked DRAM Prototype Next Year in Head-to-Head Race with Samsung, Micron",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkLXRZTWRPRE9BQmVwLUpFQlhua2I2a0htNkJJZHo5RGEzZEF6TFJTZHB3NzE1Vm1zLXNxN094bVlQY2JDLXdadE1FMHdraWU2RzVrWmxvRUZtQkE5OHJtcHg0MWFKWC1ValFUZjNiZ2luUmdaUnc?oc=5",
             "source": "BigGo Finance"
-          },
-          {
-            "title": "SKHY: SK Hynix Plans sHBM 3D DRAM to Rival Samsung, Micron",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGljZTRtWXFEYzJZSzNndmxPS1dNVjJNWlVrd0I3SjZHRlVPOWNjYWRtejR1X1A4WnNlWXNaUnV0UFhtbTlhT1Q3X2Q0UGhIbVI2ZDNWcEYxUHNTaDc3ekFjeEIyNDBxLUdXaGhmYlk5N3JwQTJ5a1VEb1NTamNjcjI4cUFKOFI0U0hVTG9Yc0JZNDNWenFtbDlTUQ?oc=5",
-            "source": "GuruFocus"
           }
         ]
       },
       {
         "ticker": "600584.SS",
         "name": "JCET",
-        "signal": "Active watch",
-        "score": 11,
-        "rationale": "1 related stories; strongest link: Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5",
+        "signal": "Strong watch",
+        "score": 22,
+        "rationale": "2 related stories; strongest link: 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
         "relatedStories": [
           {
-            "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKMFBxQTBSNmI3aWJpMW51aHJUTkhFYWNYY1ZPSlN5MmRQZWFvZnJ2Q2pQa2RSeGlxTUZzRGxyS2dTYTdKLWRXZDMxU0lPcGF1YlNYRFNDdlZlWXFzSE1UbHpSQ0w3NUpvbTlvSWtqdXZoMGs4U3c?oc=5",
-            "source": "BigGo Finance"
+            "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREw4ZXhCQUxGb1JoS2xrdEZrc0Q3LXl1UUEtU0RSLWZBM25tNmRFeGxLZGI4XzlxWGpxTG8zYVd4SklCaTlLR0c0TERrQXBkcG1POEdBUEFnZlRSakVlT3ZrU0xsWXBBYnZZU1dfd1EzQXMxcXlsTWtwSUo5dF9IOHFMQ19tR282a3c?oc=5",
+            "source": "digitimes"
+          },
+          {
+            "title": "[News] Panel-Level Packaging May Accelerate in 2027 as TSMC Eyes CoPoS Tools; Samsung, Intel Advance Plans",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0hjTGlDVDlCTDRnS1V4M0UycmVmTVBnbDdGVlJDekVzMDJjck9lUnFDSkphVVNFSlVjQjRQbjlwOUhHTWR4STQ0Rks2MXJjZmowVWZ3VlM4ZS1ic3d5VnEtendpUGF6cWNuMzdDZXR6RXpmVlB0clhrRXNvVXRyaWFBNXFzSk1LaGpPb19uWUtwNGxITDVBSDdFZTZVZnVWX05zWTBXdDRBU1QwQWJqVk5TTjdNaUpyazJFVDQtVnBDLXFBT2lwTnh0ZVFnb1B0YldCZzlKVURnX3lURUtR?oc=5",
+            "source": "TrendForce"
           }
         ]
       },
@@ -347,9 +352,14 @@
         "ticker": "688041.SS",
         "name": "Hygon",
         "signal": "Active watch",
-        "score": 9,
-        "rationale": "1 related stories; strongest link: [News] CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates, Samsung Humanoid Debut",
+        "score": 18,
+        "rationale": "2 related stories; strongest link: Intel’s Future “Coral Rapids” & “Iron Rapids” CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes “sHBM” Partnership",
         "relatedStories": [
+          {
+            "title": "Intel’s Future “Coral Rapids” & “Iron Rapids” CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes “sHBM” Partnership",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORy1DdERSLVJsdDktNjFrbktDZERFMGJHWmx3M1lOSHE1NEp2T3AwWm9Bc0pDcko0ajFHTVdYX1F1ZnBRVDh1eFFxZnE1UmREM2RuYi1zb3R3OGtNTGp5NVNiX0dyLXh4T2lCRkRmS0JUYl9MNFpzOHo3UzFISUY4WNIBhgFBVV95cUxNY0xFTjBGUHp5SktjalQxbUJhUVctU1ZTY0NLLWVBMmNPaXBNN0kwb19SN1psY2JaM0p5ZEk4QmtKNTlGVlhlZ3ZwUFktZ3FkY3lWZ1RlVWZfZFJ5U2wyTVBSNC12OXQ4Q0pkaFQ2RFk4QzlDOF91enFDRTRIU2c0RUI1bWRJZw?oc=5",
+            "source": "Wccftech"
+          },
           {
             "title": "[News] CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates, Samsung Humanoid Debut",
             "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lUTVdvSDExZUdjRGJsZDVYRExUTFlEdUZVei1sRHpzYnE1WE5TeDVfOHBpUU1hVVl3WG8yYU1ESkQ5X3lRSVBIa2F1dkRGVlQ2M1F0Y2F3TjNIN1AtalpxblN0eUJzclhVelJRU2Nwd0pWWDN1azdaUF9LWWtsSklwMDNvOEZsYldHU05UbUpsZUtCMDk5Q0RaM1AzQ2FGdDdmMUhCSlYzZHRuazViUFdsakJsaUxvZHJZLVNBU1lRZ3M3S1NPdnV6Rm1aaTFBZjBqbEtaMDR4LWVGamRjZlhraw?oc=5",
@@ -361,22 +371,20 @@
   },
   "articles": [
     {
-      "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5",
-      "summary": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027 &nbsp;&nbsp; International Business Times Australia",
-      "publishedAt": "2026-12-28T08:38:38.000Z",
-      "source": "International Business Times Australia",
+      "title": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5",
+      "summary": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race &nbsp;&nbsp; TrendForce",
+      "publishedAt": "2026-12-30T07:02:43.000Z",
+      "source": "TrendForce",
       "category": "AI Hardware",
       "keywords": [
-        "chip",
-        "chips",
-        "nvidia",
+        "micron",
         "sk hynix",
         "samsung",
-        "hbm",
-        "ai chip"
+        "dram",
+        "hbm"
       ],
-      "importanceScore": 20,
+      "importanceScore": 17,
       "importance": "High",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
@@ -393,6 +401,24 @@
         "hbm"
       ],
       "importanceScore": 17,
+      "importance": "High",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+      "summary": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem &nbsp;&nbsp; Barron's",
+      "publishedAt": "2026-12-30T11:31:00.000Z",
+      "source": "Barron's",
+      "category": "Equipment",
+      "keywords": [
+        "chip",
+        "micron",
+        "sk hynix",
+        "asml",
+        "memory"
+      ],
+      "importanceScore": 16,
       "importance": "High",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
@@ -591,24 +617,6 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnlGM2MxSFp3YUQyU3FweFZzWV9mTkZXN1VKeFgtQUl2bm9RNlZtV1lnc3ZIczBXWTRsRGF4eFRLY1cxNWtfS0NPRmFsLU4ydERjSmREampXYXg0a045di1nUnc1ZXBnZTFvR0U2WWdId3FoTDZGOTc0SWRwblZrNXV6WGFtSnB1TkNiZDBPdTMwOVNUOGotdmNVc1JwNWZ0S0d4MFVtOFNVRnZJQlJDS25mbUFYOWs?oc=5",
-      "summary": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs &nbsp;&nbsp; Manufacturing Digital",
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "source": "Manufacturing Digital",
-      "category": "Foundry",
-      "keywords": [
-        "chip",
-        "fab",
-        "tsmc",
-        "micron",
-        "sk hynix"
-      ],
-      "importanceScore": 14,
-      "importance": "High",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
-    },
-    {
       "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHo0eGVtM3JHTUdpOXJBSVdnelRlcURKcXpLNGp5aVd6a0xJb2lBcVdYR3pNcW52NkFFTzlIb3VrNlZvTXMzSDJIZEVaeEo1akc1Uk02YXJ6RDhtOS1sMzJnQXQtSW10VkxnTUZxeU5rb0YxWkhKV3FVNDZZbHg3Mm1QM2xmaWNVZFZr?oc=5",
       "summary": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries &nbsp;&nbsp; digitimes",
@@ -626,28 +634,11 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "SK Hynix Turns Up Heat On Samsung With Early 8-Layer HBM4E AI Memory",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjNZRDBSU1NvOEJQOFlTUW8tZVJxeko3bDQxR2NLaTR6d3hndE96VE5zSmRkM2Q4SEdOR2lpYnl1NUJjaVd2UzlPTVQwaWNjUjlSZFB3ZDh1bFhPamh1Y1lTTXhtTURocE05WHBsQ1hjcUdNam9uUDZabk5EejFINU8xYVg2Y3Z6UGt2cHIwZw?oc=5",
-      "summary": "SK Hynix Turns Up Heat On Samsung With Early 8-Layer HBM4E AI Memory &nbsp;&nbsp; HotHardware",
-      "publishedAt": "2026-12-28T13:07:00.000Z",
-      "source": "HotHardware",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "samsung",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 14,
-      "importance": "High",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK Hynix starts HBM4E mass production as AI memory race with Samsung heats up",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2JxVmwtcUJuV0tvSllrVWdVel9XQTc2NFMwV1djd3M5UmNXZzFKYmk5b3owMUs0VHpBeHR6ckJ6NnhHYzF0SzBQc2lYYWtFV3M3NmpacVRaanVCNlZmQnFDT3ktdGhMU3huUndpSFctRDZPbThzUHg5TXp1dVdiejJpVVhTZ0NFZlI2S3FnTEp4X0hNTVduY3JNdDZxajRXeUNWTldwakFQWFVFY0VCU0tSamViSExiNnJz0gG3AUFVX3lxTE5scTRncEFCeDRkQnNQS0xUM3UzVUhDSjUyQjZlYWdraHM5ZGU0VlNQeXVUdkFTQTNzZ2NMZi03MVBOV1Bhb19EUzB0WUl4a3YtOVl4OHRoUWVYOVhBNzRUSE9ycEw0cXM0TjFHZHROc0NHUG5saDkwYVltSGpQQkcxUUJ6Z0U5dVRBX25FUVMzVVNnM3BQMzZrbkRIUUxtcGJseEhLS0xHdVVhOEplWHhzZ3F3OUNqRQ?oc=5",
-      "summary": "SK Hynix starts HBM4E mass production as AI memory race with Samsung heats up &nbsp;&nbsp; The News International",
-      "publishedAt": "2026-12-27T07:28:00.000Z",
-      "source": "The News International",
+      "title": "Samsung, SK Hynix Ignite HBM4E AI Memory Battle",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aVEprenpzbDM3bmVfZTVKZUJrRWJ1UjJ5a1FUUmszaE1sa1VHVk1DNExaNG1JM3RnYXpyMXlOWnhpR0dkUmU4cXFhQlpxZldqVEVHSTRCOUNqTEp1RG1rNlpn?oc=5",
+      "summary": "Samsung, SK Hynix Ignite HBM4E AI Memory Battle &nbsp;&nbsp; 동아비즈니스리뷰",
+      "publishedAt": "2026-12-27T15:30:00.000Z",
+      "source": "동아비즈니스리뷰",
       "category": "AI Hardware",
       "keywords": [
         "sk hynix",
@@ -665,23 +656,6 @@
       "summary": "Omdia: HBM Demand Is Less Dependent on Nvidia as Samsung, SK Hynix Rivalry Intensifies &nbsp;&nbsp; TradingView",
       "publishedAt": "2026-12-27T04:04:00.000Z",
       "source": "TradingView",
-      "category": "AI Hardware",
-      "keywords": [
-        "nvidia",
-        "sk hynix",
-        "samsung",
-        "hbm"
-      ],
-      "importanceScore": 14,
-      "importance": "High",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Nvidia's Share of HBM Demand to Plunge to 43% Next Year; Samsung, SK Hynix to Clash Over 7th-Gen Leadership",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeGJQbmVoVHJCZS13TXlUbG9UYXFzeTdSSFB1dWpUSGFmNS1PV2lnMXNrWG9keVdEOFBQOGlfNF8yWXh4N2t0OVBoRHJRQmVOeHU5MUtzSlJtSGNqRC1ZRzNfNVNLaVNrVXhfcUwxNVdUQ1Y1Y3c?oc=5",
-      "summary": "Nvidia's Share of HBM Demand to Plunge to 43% Next Year; Samsung, SK Hynix to Clash Over 7th-Gen Leadership &nbsp;&nbsp; BigGo Finance",
-      "publishedAt": "2026-12-27T01:35:00.000Z",
-      "source": "BigGo Finance",
       "category": "AI Hardware",
       "keywords": [
         "nvidia",
@@ -730,6 +704,68 @@
       "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
     },
     {
+      "title": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0tMR2NuUVpiZG9uTUNTMmZHY3BpUkw2WG5UVDhVZEtXeEhodnphUVJEWFo4TDJWcjQwWmtTTVlfOVFEcWtldmFfeTFCSnVvdWFZQ2R4cVJySk9aQ3hDbHhDRjIycEpzZlp5bW1UcHFYd3BaSlVja29JZ3VPdTJ2YU9fSWhsZ0xXRHdtekdJNURJYnFFWkVhV05Tb3B0RFdfRFFFLWo1MElPQUJo?oc=5",
+      "summary": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity &nbsp;&nbsp; Invezz",
+      "publishedAt": "2026-12-30T12:02:17.000Z",
+      "source": "Invezz",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 13,
+      "importance": "High",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "SK Hynix Plans Two-Year ASML DUV Purchase as AI Memory Demand Grows",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWW1aR2U4VldIM3FEeGUzY0ZCSjR4bUxRcVcySk9lRlZscHBOSEoyblEzTlp4ZFhMUWdzekxyMjVzZl9xeUJXVU5hTl9mZE5xR0ZITTdWX2dTaEtid3cwYktscDdReEJJb0JlV05YQ2NwQ0ZFVWY1SzFfZUlyNXdGWGlNRG9QUjlYQzN5bUNfR1dOejA?oc=5",
+      "summary": "SK Hynix Plans Two-Year ASML DUV Purchase as AI Memory Demand Grows &nbsp;&nbsp; Unite.AI",
+      "publishedAt": "2026-12-30T10:02:04.000Z",
+      "source": "Unite.AI",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml",
+        "memory"
+      ],
+      "importanceScore": 13,
+      "importance": "High",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "SK hynix to buy 9.3 trillion won in DUV equipment from ASML",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13YmMybFhZbTR5MXZBRlNWcWlXZ3FCMkVpMnVwbTc4RzQxcEFOYVFqTHFWQTUtdFBaQVZGV1R4dTYwZEJuM2cyc3I1ZzJMeW5OUFdhbUkxeE44dzVYaDdzai0wVVpJb3paQ3dITGI1d3BLRGVGdGdVekJ30gGOAUFVX3lxTFBTdXhBYURoUEdXQmtoUFBfam4zb3RzOW5aZ1NEYzRqRmRPTWw4MDBQeHNsT2hmQ1VwcGR5UTBFcEZQNlEzSjFvVnBXTDV5cVY1N293ZjFuOVZwMmpCbEQ4OV8yaVNBcjUxM3lpbjViYlJQWVcwdnJlVzR4VE16aE5WS1BtWEtGLUExaXd4WXc?oc=5",
+      "summary": "SK hynix to buy 9.3 trillion won in DUV equipment from ASML &nbsp;&nbsp; Chosunbiz",
+      "publishedAt": "2026-12-30T09:27:00.000Z",
+      "source": "Chosunbiz",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 13,
+      "importance": "High",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVF3MnZCRUVsUS01S0RGY2VJdjJ6dllRd1RPWTdtMHhVOVlBaW5JUnItZzdUMmVtdjhyZS1PT2J1MFRHYnRWZ19UaWp3OUZOQ0xJc1dBY0N5UWhEdTc4dmJfMTBlYkJPYmdrVS03dFhjZ2s2MzZJU0dBdndqdEs0VkVrSlRnZnBTQVgzbEF1SnM2NDh0b3V5YmFlSjZZbTVTZUk3VVoyUUl1S1NRLXF0U25QSkRIb3daYW1LSjNR?oc=5",
+      "summary": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron &nbsp;&nbsp; Investing.com",
+      "publishedAt": "2026-12-30T02:47:09.000Z",
+      "source": "Investing.com",
+      "category": "Memory",
+      "keywords": [
+        "micron",
+        "sk hynix",
+        "samsung"
+      ],
+      "importanceScore": 13,
+      "importance": "High",
+      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
+    },
+    {
       "title": "[News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High as NVIDIA Demand Reportedly Shifts",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUUlfVzkzSUhzRTg0U3h5WjlET2xrMHhLdkxoUUxtX0dXNVdaTlRDWm44dVdTRGYyUWw5cGs4T2thZXYwbXBKeU52X2RqT2IyOHFFeFhydmxDQm5POGZtUDZZNldsNW5XRGRDSXZMQUhla0Qxdm5uTV9KUERNSkVyVjlCZ0N3ZFNEalZ0RGxVamFNVWdJM19hSVRORWFxNW5RbkkyZjE2b29PZjA1VjMyZU51czhnZndXcFQ2eG5yckFDOUxBUUljbkFEUU1UdERVQkpaSFhWTFdadUNJWnRTVkhDbS02ZmEyZDFTQlZVNWgxZw?oc=5",
       "summary": "[News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High as NVIDIA Demand Reportedly Shifts &nbsp;&nbsp; TrendForce",
@@ -762,21 +798,40 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2JLaHlBNEdjVnctdTFlYW9uVXdpdGhnS0loa0pha2haUkJXcm5BZW1icVNHYURRUFB1ZXUzWTBNV2doTjhUSGVSOUxQYmk2MFJQbGVPTWhqaXBySlBrSzYzZVZ4TnJpVm9FeEwyVXl5VndlYW9OLUloVDI1TXpwZHFXekFyRjgxRG9VUkE5blhJOGM?oc=5",
-      "summary": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely &nbsp;&nbsp; shattered.io",
-      "publishedAt": "2026-12-27T09:21:03.000Z",
-      "source": "shattered.io",
+      "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREw4ZXhCQUxGb1JoS2xrdEZrc0Q3LXl1UUEtU0RSLWZBM25tNmRFeGxLZGI4XzlxWGpxTG8zYVd4SklCaTlLR0c0TERrQXBkcG1POEdBUEFnZlRSakVlT3ZrU0xsWXBBYnZZU1dfd1EzQXMxcXlsTWtwSUo5dF9IOHFMQ19tR282a3c?oc=5",
+      "summary": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply &nbsp;&nbsp; digitimes",
+      "publishedAt": "2026-12-27T16:05:00.000Z",
+      "source": "digitimes",
       "category": "AI Hardware",
       "keywords": [
+        "chip",
         "foundry",
         "tsmc",
-        "nvidia",
-        "amd"
+        "ai chip",
+        "packaging"
       ],
       "importanceScore": 13,
       "importance": "High",
       "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+    },
+    {
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOM05yemVHQ0ZrcFNqelNtaFV0RHB0akxLV2lBY01HSHdrQjdpUHpLeW9JUzJiOXlPdmtLRWxvTWUtSlpjWTI5LWpnZ21raWEzTjRiUjQweVBYaGxaOGJKOS1LYmd5NWZoZllRclBKQkgwc203ZG1DeUdVcWVzbFJyaVNodnIzUjJFUTN6MGFwY18zdDZvbS15SThaTUE2NHFLVnZTYlRGSGZMMTRqZW9RWmdadXNQa1MzVjAzQTJiV0EyTWxkd05TOEhQZVJEUGZEYnNvMXlaQ19FS3NUTklDUUlNQXVybC1Pa0NWM1RIaTZ1WEZDelhzd2lkYVJVWE5NcVE0MmhCMzlaRzNOcVZZLWJ5SlZKVFdjS0Z0TTZyQXUxMnJVY21pTHNPRU5JOG9FV0J6SW1rbkdVaFlya215RU1ITC1rRWxPdmJYWkh6TFh1bDZyYldVOWR3T0dXY0xX?oc=5",
+      "summary": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots &nbsp;&nbsp; Tom's Hardware",
+      "publishedAt": "2026-12-30T12:40:00.000Z",
+      "source": "Tom's Hardware",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "silicon",
+        "broadcom",
+        "hbm",
+        "ai chip"
+      ],
+      "importanceScore": 12,
+      "importance": "High",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "Samsung, SK hynix shares fall as AI memory outlook weakens",
@@ -827,20 +882,38 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1gyd2syOGRta0x0OFJGWTRrdl8xczNqbFMyZEJyZmI4UjFORkI3X2VlaTA2WUxFNjlFbTdRaXpXTWNuYkZHNkVCdHZJRGdtNzlnMnpuYzVQb0N0RS1TVWl6WmhVT2hkTk9wSUllWUwybkNwY0gyOGVNdUlYZ1FiNnRlWklrS1daaWg4aGhBT3VRVmxfa3pCanRUNm5tazY4dXpfWHBvaG02cS1Sc3VkWUhONTNKS25XUFFQWW81MUJaRnpaUUE1elR3SHlFa3JrXzFVN2Z3?oc=5",
-      "summary": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers &nbsp;&nbsp; ET CIO SEA",
-      "publishedAt": "2026-12-29T12:45:00.000Z",
-      "source": "ET CIO SEA",
-      "category": "AI Hardware",
+      "title": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnlGM2MxSFp3YUQyU3FweFZzWV9mTkZXN1VKeFgtQUl2bm9RNlZtV1lnc3ZIczBXWTRsRGF4eFRLY1cxNWtfS0NPRmFsLU4ydERjSmREampXYXg0a045di1nUnc1ZXBnZTFvR0U2WWdId3FoTDZGOTc0SWRwblZrNXV6WGFtSnB1TkNiZDBPdTMwOVNUOGotdmNVc1JwNWZ0S0d4MFVtOFNVRnZJQlJDS25mbUFYOWs?oc=5",
+      "summary": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs &nbsp;&nbsp; Manufacturing Digital",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
+      "source": "Manufacturing Digital",
+      "category": "Foundry",
       "keywords": [
         "chip",
-        "nvidia",
-        "ai chip"
+        "fab",
+        "tsmc",
+        "micron",
+        "sk hynix"
       ],
       "importanceScore": 12,
       "importance": "High",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+    },
+    {
+      "title": "Samsung and SK hynix HBM race set to expand from speed to capacity",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JSXdlam9ORnFaVFdQTGg1bC0zYXlsNUl2dzRrSUJVQjdta0UyeVNtSUVoVTFmV1FiXzhaeEdlQkFZUWFsWVRwUmJnb283QWxBSXpmX19sZ0x0Y3dMdXdnUFNPSkxPSnlxVUw4dkpNOEVXUGxLbWR3OHJn0gGOAUFVX3lxTE1OVkFvTnhFUlVONlpwOTNTSnI4dURUX1dya0E0S21XT0lTUVR0NHotVDJSRzJhV21QRHJVNXJhcGpTVzJodjB5RkMxZkc3X1dleHhwbmF3dE5xTU1mTEtnUy1ab1NXWHFORjNHcDliWWtVR0FGamRsVHE3QjFIZHpTdkxHTU9hQU8xSDN0UVE?oc=5",
+      "summary": "Samsung and SK hynix HBM race set to expand from speed to capacity &nbsp;&nbsp; Chosunbiz",
+      "publishedAt": "2026-12-29T04:51:00.000Z",
+      "source": "Chosunbiz",
+      "category": "AI Hardware",
+      "keywords": [
+        "sk hynix",
+        "samsung",
+        "hbm"
+      ],
+      "importanceScore": 12,
+      "importance": "High",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
@@ -975,6 +1048,241 @@
       "whyImportant": "Equipment signals future capacity and technology-node progress."
     },
     {
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "summary": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "publishedAt": "2026-12-30T13:20:00.000Z",
+      "source": "Tom's Hardware",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "silicon",
+        "dram",
+        "hbm"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "ASML Wins €6.53 Billion SK Hynix Order While Washington's Export Bill Clouds Its Chinese Service B",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1ZpQ0xDS2F5azZ3UHNWbTAxU2lWYXdiX1NlN1pKMkRTSHBQQmY2UnBDb05QLUREb0FMMUlfXzEtRms1TWRCZmZvRVhDZTZZSmZ2eEI4Y2daUjVfTnI5UmlyNjVGNDR6dVQ5TzhVZHRpUm91ZXhnU1dSaXFrT09aMmVONTAybkc3YVZhdFduMEprT3ZtdW13bDN5U08xVllUVHdRTk8wYV9GM24xallzUVRVZFRUZjdhUE10YlpkUzlUZWNtQkVYQk1IR1NFN3lmTUk4NS15bE9WdkRBdkJkcE5lcTg2TGxKOHYxQ2dtNi1LeTRMVGdzenJlVQ?oc=5",
+      "summary": "ASML Wins €6.53 Billion SK Hynix Order While Washington's Export Bill Clouds Its Chinese Service B &nbsp;&nbsp; AD HOC NEWS",
+      "publishedAt": "2026-12-30T12:52:44.000Z",
+      "source": "AD HOC NEWS",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "TSMC to take nearly 90% of Q4 foundry revenue growth, Counterpoint says",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlNISWo5TEVySzNLX2M4eW1YUjhBNFhPa2M4ZlJzTER6M1F5TTZhSVNuYTlGby14VHJBTXV4ejVtTm1PQWtCcmFNbXpxZVlzaDJCWTBZd3pYOS1Pb0lhdEZsRHpYSEt3YjBoZEstcmxmVms2VVZfVzNOc244ak92d09ZZmNkdVJNUjJIMlBkN1J1YWUx?oc=5",
+      "summary": "TSMC to take nearly 90% of Q4 foundry revenue growth, Counterpoint says &nbsp;&nbsp; MLQ.ai",
+      "publishedAt": "2026-12-30T12:45:49.000Z",
+      "source": "MLQ.ai",
+      "category": "Foundry",
+      "keywords": [
+        "foundry",
+        "tsmc"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+    },
+    {
+      "title": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3RrZWlJcFJrSjBRb1BETWRmUEJmUVBaSzctNmVwRjZueWZKRjRtR014WjNIblFyRzB5ajVRS2dJVWxvdnI4WlZtVFVTU3I2cnRYNzhnOUNNUUtsTmprRFEtWjZ3WHFqWVhmY2Q4V3c4aDRJaHhlM21mb2FBTmpkLUM3WDVraFFIRGc?oc=5",
+      "summary": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom &nbsp;&nbsp; Benzinga",
+      "publishedAt": "2026-12-30T11:30:05.000Z",
+      "source": "Benzinga",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "sk hynix",
+        "ai chip"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3UWZXX25SYV9KZ1BNcW5veHJGd3Ixa0wtVUotVjRlbGdTS3RrLU8wcVl0TU1va3BGVUowVkZUU1NTbUdRTFc2b1hhU2txX0xTMzZ1TmFvSTl6ZzhaTXVzWnUxcEZvcFJOOW5ZM0RISkQtQTRpRWtJd9IBfkFVX3lxTE1Xc180R1RtdS1CTDlheS1hVlZEYlROOXd0MzM1UVUxWHFvbW9kNmtudHI1YkNpSVRWS1pLWUIzM3hiN1NkM25GYklfeVFVR19nU2VaeEVSQjU1UkdNM0x5MUNRSVY1ZWcxVWs0Q3pPNDJPRFdVQWctbjBPM25tdw?oc=5",
+      "summary": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026 &nbsp;&nbsp; Wccftech",
+      "publishedAt": "2026-12-30T11:14:16.000Z",
+      "source": "Wccftech",
+      "category": "Foundry",
+      "keywords": [
+        "foundry",
+        "tsmc"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+    },
+    {
+      "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+      "summary": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML &nbsp;&nbsp; Reuters",
+      "publishedAt": "2026-12-30T10:32:01.000Z",
+      "source": "Reuters",
+      "category": "Equipment",
+      "keywords": [
+        "chip",
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaXlpVWZpRUswaWJweW5lV0szaTRTdUtsVFJSRHJVai00bjNfeS1OTU5WTW5TbkViT0xkeUZJenVnUWN5Z3JCQmhJMTNkMU45WmFJYnkwdTFzWHVBbXk3cDlGdFJrdDAyRGZ2RFFOZkpDeGRWWWxidW5KandJRG1YTWYySmJBZ21ZTDd1UldHbmJ1Vnp5SDY0TDd6bGFOZEhZZmctbVpNcXVjNWpXUmRyVjIzcnBEOU5iQ1NmSlRNR1lhMGtBSC1PeUxHSHNRWllZOGNDeklnVG90Z3I3enNYR0k2LWTSAeoBQVVfeXFMT0FZZFlTdV9RNzJha3p3emFGVFF1NHNiS0oyajJacDlCOU8zVE1rX1BiaTRqRGFlYVRzQ1M2NzZGS0ViNUozRjN1ME5WRWVtU0Q0clU0NUNIb1RYNG9zODdiRFhSZlJDZUp6STFFUDVPZWNDdkNuTEw4VEV6RXF3eTUwUDlGblZva2hXODA0SDBLVl9vcFdkR29ZdlV4TnRXR2ZDQXV3WFVDX1J5a2JUZXZadE0zX3hVRW5qeS1Za054bkZOenZUZm9JXzd1YkxONmhSekNjTzRadXJ1T3JSVTBick5mR1ZTRGhB?oc=5",
+      "summary": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion &nbsp;&nbsp; The Economic Times",
+      "publishedAt": "2026-12-30T10:21:00.000Z",
+      "source": "The Economic Times",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+      "summary": "How Megaspeed Became a Conduit for Nvidia Chips to China &nbsp;&nbsp; The New York Times",
+      "publishedAt": "2026-12-30T10:17:00.000Z",
+      "source": "The New York Times",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "chips",
+        "nvidia"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
+    },
+    {
+      "title": "SK Hynix Stock Rises Premarket After $7B ASML Order",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVBfa3pva0N3b19Nd0VPbGYwVVlUYTlIUUZtTHNNbXhqOWtfZmZMTFNsa2RtbHJJUUtpbWFlY3RXRDlZM2h1SmNVY3o0MU1ad0Z4Vk1Cd3RCbkJ3Q2hZOVMtdGZmaWxOY21RVnZoRGRTWnFPV1Nob0FLRlpoSTBMUzdFWEFjNW5BYlVxcVJ6MU83TU50dTM1WnI1M1pYekxPQzJCeEdndzZpendJcnhrbw?oc=5",
+      "summary": "SK Hynix Stock Rises Premarket After $7B ASML Order &nbsp;&nbsp; TradingView",
+      "publishedAt": "2026-12-30T09:24:27.000Z",
+      "source": "TradingView",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGxBOTkyNkk5Zk9aX1JVbFFpc2dFWmF3Q0tvTGV5blJmTHJMX3hnaW5obFU1Q3lFSS0zamZyQkRTbEtZREplaGhBVDZJT0FBZGhXVjVMWEJDQ0xQXzFGc1U2ZElRWG9yeG9FMHZQZ3Qtei1FOHdlVHVFWUY0QVM4SGFWMUViVV9sTXlTUzlaVUYzZFotQ01wLUZ1MDh5NU0?oc=5",
+      "summary": "SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028 &nbsp;&nbsp; Startup Fortune",
+      "publishedAt": "2026-12-30T09:17:57.000Z",
+      "source": "Startup Fortune",
+      "category": "Equipment",
+      "keywords": [
+        "chip",
+        "sk hynix",
+        "asml"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "China’s AI chip-design push exposes stubborn reliance on more powerful US models",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllpRTFzWktFVVhJMm9hOE9admpHWGpkQTQ2Q29zYnZvTnJMSFNTcHFwdDE4R1B4T1FJTHVHQXVKYmZPLWMwYlp4eEdZUW1aLUkxSFBuZjdzM1F2THNITGNaY1F4YXhjNWxfZE96TkdhTTg5R3JYVFZtd2VreExocGxiMVkwX3hRYU4xTVVpUkNYeEFJb0o5emZZZTQ3LTZDWlRodGJjQnRQVUQ3dFZHTFNvLWJJa2JaLWRwc0xhUGfSAcABQVVfeXFMT1R2Q3BLdFZWSWRLeENpWmdDdmJIaGhOcnRCWHM2dm5salB5YmNJX1NxeWhyb1RkME16OWZxZ2Q2Y1lMN2V0MzZTMHIzcDFrSnQyZkFqZUxQNVdiNTA0Y3ZtVmQtSmxWaW1CanF4bVA1dWFCQ0gtRV96cF82MXVqR0trdnpRV3RxWm1SV2xDTjlvQ0Nmakt3YS00ekdsbF9jbFJDM2lLeS1KVjdZUXpRZV8xNEd2eEpyc2xxRWNFSlhm?oc=5",
+      "summary": "China’s AI chip-design push exposes stubborn reliance on more powerful US models &nbsp;&nbsp; South China Morning Post",
+      "publishedAt": "2026-12-30T09:00:09.000Z",
+      "source": "South China Morning Post",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "ai chip"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "SK hynix to buy $6.94B in ASML DUV lithography scanners over two years, lifting 2026 orders past 21T won",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbHVvTkoyT0lFZERQNmVrV0djQ3h1SUM5QXJDZWdfNDJOVGRHVzZyTEFXZERwNGtaTkR4UlhqYUJmdzBtV3ppYkdvYUJTbm9sZnBoNUp1c0tHRjR6RHgzeEswbDAwMUhyaVVUN3VzR2E4VWpxZ2tsNnU4bXRDLTZ1U3dfTHo2ekRxRU9UM1p0dGxDaDBNZ3BFSUlobFJMejN6LTZlcVdpVU5kV1k0X2NfWkpWOE9NVG5lM3RYQUFCVQ?oc=5",
+      "summary": "SK hynix to buy $6.94B in ASML DUV lithography scanners over two years, lifting 2026 orders past 21T won &nbsp;&nbsp; MLQ.ai",
+      "publishedAt": "2026-12-30T08:35:47.000Z",
+      "source": "MLQ.ai",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "asml",
+        "lithography"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
+      "title": "(PR) DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
+      "url": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
+      "summary": "TrendForce's latest research on the memory industry indicates that server procurement momentum in Asia has weakened significantly. This follows the introduction of restrictions on remote access to computing resources and advanced-node wafer starts by the U....",
+      "publishedAt": "2026-12-30T08:20:11.000Z",
+      "source": "TechPowerUp",
+      "category": "Foundry",
+      "keywords": [
+        "wafer",
+        "memory",
+        "dram",
+        "nand",
+        "export control"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "Policy risk could change supply chains, margins, or China access."
+    },
+    {
+      "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW1PcWN5Ql9KOVlYdDVMMVhaNFFCMDlCeDJNVzh3UDloWWFYNzUwb1d2c0hVTk5VcWNOVm8xOE52WTRkQ3loRy1JVGp4eDY2Rmd6bXJEb29EZHJJT1hqQU1va1FBU05oeUJrdXdnYkxoNjBQMV9nWVZJVEdRY0F4d0tZM043eWtzS1BncVRKV1BOUTZaSjlnRDBxeEloSTh6bzdtVWc3Z2hYRmtf?oc=5",
+      "summary": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027 &nbsp;&nbsp; Mashable India",
+      "publishedAt": "2026-12-30T03:43:20.000Z",
+      "source": "Mashable India",
+      "category": "AI Hardware",
+      "keywords": [
+        "samsung",
+        "hbm"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGZfS0FPaENSc0xERnowVm9Pa0tDaTZfNGQwcmxudHQ4Q25VOVc2dFpaUi1KODJoQ3V4RGVrOHk3cG9reXRlQWNjc1h3WkRscWozcko1MkhFUUk5dDEydUZaZUVWM3o2Z3BNanczZkJ2dHJPVXY0SVRsYlQySDJnZmU5SkxkVmJqTXJQWGEyQmdScHg4bkhoX3JuR2gyTlg3My1OeC1sdDJMSWRXZHdPdWVYZlp1S3hwVHF3SDBKTHplMmVlYkV0VUZ4Yw?oc=5",
+      "summary": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter &nbsp;&nbsp; TradingView",
+      "publishedAt": "2026-12-29T21:19:55.000Z",
+      "source": "TradingView",
+      "category": "AI Hardware",
+      "keywords": [
+        "sk hynix",
+        "hbm"
+      ],
+      "importanceScore": 11,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
       "title": "SK Hynix’s 32GB HBM4E: What It Means for AI Infrastructure",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CX3FEX1prdEFvcGVHcmRlMk1Pc3I3eWRHcHZjbzN1SjRXU3RFZXYtNUlWOVRsQW14SHhPeU9lYmx0VDZQMWtEanR3VzVoU1hyUk92SGg5U1B4OUhBMk00LU5fWWZRamF5RHY3VG8wRDdTSUo0Z1hxRkt3?oc=5",
       "summary": "SK Hynix’s 32GB HBM4E: What It Means for AI Infrastructure &nbsp;&nbsp; eWeek",
@@ -990,52 +1298,19 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
-      "summary": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? &nbsp;&nbsp; Al Jazeera",
-      "publishedAt": "2026-12-29T13:51:47.000Z",
-      "source": "Al Jazeera",
-      "category": "AI Hardware",
+      "title": "Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2dTZVh2YUJudGk2QUprMURPeUlrVmdmZHMtX18wbmM1WHJmZEdxeWZEZ19BQ0NvQ3phVk5GYjlhX0V0VHM5UzRxMjZ3SDZCTVpsZzNaYUhnbFlfUUI3SXBoeHRhYkFqZk9CQkkwTThNd3lHYzBfYTlSZHZ4NjhRSFpYOXZwNk1TMjNWdVUyVnh0bHlt?oc=5",
+      "summary": "Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist &nbsp;&nbsp; TechSpot",
+      "publishedAt": "2026-12-29T10:18:00.000Z",
+      "source": "TechSpot",
+      "category": "Memory",
       "keywords": [
-        "chip",
-        "ai chip"
+        "micron",
+        "sk hynix"
       ],
       "importanceScore": 11,
       "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-      "summary": "How Megaspeed Became a Conduit for Nvidia Chips to China &nbsp;&nbsp; The New York Times",
-      "publishedAt": "2026-12-29T10:01:06.000Z",
-      "source": "The New York Times",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "chips",
-        "nvidia"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
-    },
-    {
-      "title": "Trump Won't Sign Chip Export Law; Samsung, SK hynix China Fab Licenses Expire Day Before It Starts",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUFZuUjJ2Rl9zcHpBSmdnX2Nzc3hRZHVhTkFLYVh0SGJZempyVVRXZmRmLUgtZVdxREpINEhMZDltWG95emdqZ2c1YWk2SkhCQjE1Umxqd0tFM0dSM19PZm5scVVyVEhtdmdnTG43NEs5aUVzU1lWSjdxQVE3Q0xIaWwwVkdRUGdFZEw0eWdzZGlEUkFuZ0JYaWxLbmRzWDFka0loWFcxODFPNjBIclIzS2M2M3EtWDU5OVA3enFYeDhaWGVscng5SzQ4OVVsa2tlX0tYSkwxbi1Pa09rSGVON2pIZmk?oc=5",
-      "summary": "Trump Won't Sign Chip Export Law; Samsung, SK hynix China Fab Licenses Expire Day Before It Starts &nbsp;&nbsp; Tech Times",
-      "publishedAt": "2026-12-29T02:22:46.000Z",
-      "source": "Tech Times",
-      "category": "Foundry",
-      "keywords": [
-        "chip",
-        "fab",
-        "sk hynix",
-        "samsung"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
     },
     {
       "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
@@ -1103,47 +1378,13 @@
     },
     {
       "title": "SK Hynix Falls 4% Despite Starting Mass Production of Its Next-Generation HBM4E Memory Chip Ahead of Schedule as Chip Stocks Slide",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWHlwaVhOQWtCUkhabWhGbGtGdFQ4Y0VGVjlwZVFVeW9OMmZNUk5xX3VOR0xoak5KdHNQeDBVTTFKTC1xb2xUZWNkN1dKaVA1NHEzVkxMVjV5djZEV2V1cDEwYnFhaVBpN1hsUV94aUtjZXRuVkhVckI4NTMxclRPY3cwMWlpQkw3NS1aSVBOekJuX2JybHpIcXM0bW9hWFpSSk5sNVpldnJfbFl0RVRpckZrbml3Z3V5UWg0SnItQkRJaHFReVJpU1R0eVk0NGF4ajB1ekREZURMczRMTmxOZzl1T2doUlVySTN3WWVFOFNGMFJhcEtJRVBIQmZpb0dGaUZFTnIyWGxoWW82dUhCOHl0czR3QWp3dWZfdXdnSm1iNDFPWC1qZUo4R2VwMGRqYnBXa0VXYVVCUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPQ0dNMl9UTGJLSDlFbGM4SEhsczJ5WEVHUWd4TkdCMGJpVUlpcjRuVnU2RmxTU0hhdXZDU0czd2FpdzVtNTJFcHlLdHFFLUNPSjhYSjhQbGZrT2tFdzhCT202TDNfdmNmMWN1S3kyWUp2NktWeWZoQWI0WWJWd0tXN1BEbDdqcTVJZjFKWEN0MllBeGMyd2tRYnhiZzY2emVvNTViTzM1TTBxaG80cWs2dENMMlpDV0p2b3ZnY2NtVGVTWkhuQnZUSVU5QWtSQ0FzYk5uZ1VJV1JRNFZ5RFg1Y0Y2R1p3UXZnS1dEeVNmbXRNa3VLUG5VRjE4UV9faFN1aUN2RFVJM28wRWlheTNMOERNTXI2emZJRElSc252cTF3d1ZxQTZ1YVBSdTJlNF9QY0dWRGV6WkxhZw?oc=5",
       "summary": "SK Hynix Falls 4% Despite Starting Mass Production of Its Next-Generation HBM4E Memory Chip Ahead of Schedule as Chip Stocks Slide &nbsp;&nbsp; The Globe and Mail",
-      "publishedAt": "2026-12-28T14:58:45.000Z",
+      "publishedAt": "2026-12-28T15:06:02.000Z",
       "source": "The Globe and Mail",
       "category": "AI Hardware",
       "keywords": [
         "chip",
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK hynix Starts Mass Production of HBM4E Memory Chips Ahead of Schedule",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjdOUlQwWGg3MXJMSmxRZjZMdnNaWjE1VU5yM2k4dEN3V1NMbTFKTUhJcWt0WUN3OWNreUlwSE9FaWY1Nks4N0JZeGszZWkydE5hRG1OX19FN29Zb3RQV0tvc0xXWjdPTmdaZy0yZFZGNHBxa3Q3cDZfSzcyX0cxd1ptMVlvUjJ6QmctTi1ENk9rOVU4UEloOWoyZU5uV3BBdU9DLWsxUWEzN1AzSEE?oc=5",
-      "summary": "SK hynix Starts Mass Production of HBM4E Memory Chips Ahead of Schedule &nbsp;&nbsp; WinBuzzer",
-      "publishedAt": "2026-12-28T14:34:34.000Z",
-      "source": "WinBuzzer",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "chips",
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "South Korea's SK hynix starts producing eight-layer HBM4E memory",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43OGdjSzJzeXJzYnB0cm5iWXVaS3EyRFRiQ05pT2cxa09pbEhZZ3doMWItVkRmR3NwSE9wOGR6R3hqNU8wejY2VllLY05pUTA3bzFZcWR0VW5OTnNVUFUwLTJCc1dOOEt3U3R5TERn?oc=5",
-      "summary": "South Korea's SK hynix starts producing eight-layer HBM4E memory &nbsp;&nbsp; TNGlobal",
-      "publishedAt": "2026-12-28T13:03:34.000Z",
-      "source": "TNGlobal",
-      "category": "AI Hardware",
-      "keywords": [
         "sk hynix",
         "memory",
         "hbm"
@@ -1171,39 +1412,6 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "SK hynix starts mass production of HBM4E memory chip",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1l6QktNRVg2ZW1uTDNGXzZKVE1Yd2pBQ195OHdDbWl1Qzc1M2pxVWNzd2loazVoWGFBTmhhcVp4OU5wVDBESzBmU2VCWVRNMU9OZVBUaDJxeHExRmxNU3Q1bjJVcHVyV2Jia1Q0MG1Vb19BM1ZtazhuYkdPYXBWdXlnTDNuNHpNX3drSlc2MXlZcnlvVWNUeGdnT2dnTzFsNGlDMzZOZ2dyOGN2ZUljdQ?oc=5",
-      "summary": "SK hynix starts mass production of HBM4E memory chip &nbsp;&nbsp; StreetInsider",
-      "publishedAt": "2026-12-28T11:07:26.000Z",
-      "source": "StreetInsider",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK Hynix Finalizes sHBM Technology to Seize the Next High Ground in AI Memory",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmpSUmZQYjNKTnB4OGM4ZkZZa3dlcllncjVMcE9DM1g5dGMzdFhfS3FjQmNDeEdnaGtCb1pKTmJUNzVxdEdpbnZCai1iWDFNSWU0YXFyWFkyNW1uYXM2NEJGaUMxRnYxczhlaWFTRHl4cjV2UzZBUGlBbVVWR3g2cTdLNHUzVl90TXI3N21MQ1E4WjV6eXNRakZKeGFad1dVTHZz?oc=5",
-      "summary": "SK Hynix Finalizes sHBM Technology to Seize the Next High Ground in AI Memory &nbsp;&nbsp; Moomoo",
-      "publishedAt": "2026-12-28T08:51:00.000Z",
-      "source": "Moomoo",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
       "title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajhhNDVsRnlXdHhQdDItc0hqSnl0WWwtUlUyODRFOFAyTmptaTR1MkU4Qk5xVDk4M0ZUTnBOTjJWMVFGWFE5Rjc1bTNyRHplVXhMWmRKaDBtSjVrWVlMX01WazBQRWlVcEdwVFdwQkdSVHotUTZYRlM4RnhvQURfS3F6M1lmTVpTZzhmRVMyeUprSHkta2o1eWZ0ay1DVkVnUS1pUlhWQWEzSEtG?oc=5",
       "summary": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production &nbsp;&nbsp; SiliconANGLE",
@@ -1213,22 +1421,6 @@
       "keywords": [
         "chip",
         "silicon",
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK hynix Begins Early HBM4E Production to Strengthen AI Memory Leadership",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSlY3YXM3UTdkMHA2eC1tZFQxOFpYYWdHUk5MRGxOck13b3dDWnJPTEloWHhLUFZMMTZ2N3c2MnR5Qld2MVhGXzhmUmdIYzVGSWhVVEMtdnZKZ01qZmdkWklIVEgwbjNaUDVIbFc2RlprZHVX?oc=5",
-      "summary": "SK hynix Begins Early HBM4E Production to Strengthen AI Memory Leadership &nbsp;&nbsp; Businesskorea",
-      "publishedAt": "2026-12-28T01:33:02.000Z",
-      "source": "Businesskorea",
-      "category": "AI Hardware",
-      "keywords": [
         "sk hynix",
         "memory",
         "hbm"
@@ -1255,36 +1447,21 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
-      "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTNKQUg0aE9kLWVTVWwtWlFJTE5FZ2NraHhDU19yUlpVTXNnekltdC1kRVlERjZkSDBYZ05zZXR5QTBaUUhLUWxpTngxZ2VDZE40a2RFNXRIRWxsVmVhVDF5LXhXa3pnb3JUdnY3YmpKR0pWR2EwWGdUWDlNeGY1RVp6TE1VZ9IBiwFBVV95cUxQSlR1ZWlia3VaNi13Y0loRTNEUGo4VHpUU285OTdLTUY0cXMyN3ZrVWl3RkNYajcybUNiRmtGb0lBdDVCOEdHS1FLbVBYTXgyU1JhRmMzZzhsLW5BZDl4Uk5XelpKdF85ckFnWURLN1F6Rnh5WF9mNEVzaDZyY1FhRkJTT1lmUktiZE9J?oc=5",
-      "summary": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency &nbsp;&nbsp; Wccftech",
-      "publishedAt": "2026-12-27T10:00:12.000Z",
-      "source": "Wccftech",
+      "title": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2JLaHlBNEdjVnctdTFlYW9uVXdpdGhnS0loa0pha2haUkJXcm5BZW1icVNHYURRUFB1ZXUzWTBNV2doTjhUSGVSOUxQYmk2MFJQbGVPTWhqaXBySlBrSzYzZVZ4TnJpVm9FeEwyVXl5VndlYW9OLUloVDI1TXpwZHFXekFyRjgxRG9VUkE5blhJOGM?oc=5",
+      "summary": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely &nbsp;&nbsp; shattered.io",
+      "publishedAt": "2026-12-27T09:21:03.000Z",
+      "source": "shattered.io",
       "category": "AI Hardware",
       "keywords": [
-        "sk hynix",
-        "memory",
-        "hbm"
+        "foundry",
+        "tsmc",
+        "nvidia",
+        "amd"
       ],
       "importanceScore": 11,
       "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
-      "summary": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early &nbsp;&nbsp; Bloomberg.com",
-      "publishedAt": "2026-12-27T09:13:02.000Z",
-      "source": "Bloomberg.com",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "memory",
-        "hbm"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
     },
     {
       "title": "Samsung eyes HBM crown as Nvidia's dominance wanes",
@@ -1301,22 +1478,6 @@
       "importanceScore": 11,
       "importance": "Medium",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "China threatens retaliation over US chip export bill: Nvidia and ASML face fresh trade risks",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGMwNWtfMXpkcEhETy1YNzVYYUtrZ0szeUh3TzVpSVNYNElFSGtHUjF4ZjdvT3pWR29HRHh0SVlpcTdKYUdoZ0l4M1Uwck9aRlNGeFVTb01USjF0RF9icldzZzdCQWloQ1VwWXpReGtvRGp5b0RtWnNiUTdRMXlCMDhscm1JaW5QRkZQQkFySWJPSEF3OE15RHliX05JWFl4dkVkTk1BLUR2cEZ6VE9MNVNjbEx1LTdzRmxNbnFiZGRVRTJaNE9tNTVJdUdmVmFGTjE5eE5Daw?oc=5",
-      "summary": "China threatens retaliation over US chip export bill: Nvidia and ASML face fresh trade risks &nbsp;&nbsp; Business Upturn",
-      "publishedAt": "2026-12-26T15:58:00.000Z",
-      "source": "Business Upturn",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "nvidia",
-        "asml"
-      ],
-      "importanceScore": 11,
-      "importance": "Medium",
-      "whyImportant": "Equipment signals future capacity and technology-node progress."
     },
     {
       "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
@@ -1353,21 +1514,17 @@
       "whyImportant": "Equipment signals future capacity and technology-node progress."
     },
     {
-      "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKMFBxQTBSNmI3aWJpMW51aHJUTkhFYWNYY1ZPSlN5MmRQZWFvZnJ2Q2pQa2RSeGlxTUZzRGxyS2dTYTdKLWRXZDMxU0lPcGF1YlNYRFNDdlZlWXFzSE1UbHpSQ0w3NUpvbTlvSWtqdXZoMGs4U3c?oc=5",
-      "summary": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 &nbsp;&nbsp; BigGo Finance",
-      "publishedAt": "2026-12-23T09:55:00.000Z",
-      "source": "BigGo Finance",
+      "title": "(PR) GIGABYTE AI TOP ATOM 64 GB Now Available, Expanding Options for Desktop AI Development",
+      "url": "https://www.techpowerup.com/356258/gigabyte-ai-top-atom-64-gb-now-available-expanding-options-for-desktop-ai-development",
+      "summary": "GIGABYTE, the world's leading technology brand, today announced the market availability of the 64 GB unified-memory version of GIGABYTE AI TOP ATOM, expanding its existing 128 GB offering. Based on the NVIDIA DGX Spark platform, both configurations share th...",
+      "publishedAt": "2026-12-30T12:03:50.000Z",
+      "source": "TechPowerUp",
       "category": "AI Hardware",
       "keywords": [
-        "chip",
-        "broadcom",
-        "samsung",
-        "hbm",
-        "ai chip",
-        "packaging"
+        "nvidia",
+        "memory"
       ],
-      "importanceScore": 11,
+      "importanceScore": 10,
       "importance": "Medium",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
@@ -1417,20 +1574,20 @@
       "whyImportant": "Equipment story with potential read-through for semiconductor demand or supply."
     },
     {
-      "title": "Samsung-Qualcomm 2nm Foundry Talks Hit Pricing Wall, Pushing Production to 2027",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tb1lKLUkzNF85U2VOZ1dwTjNmSHlVLVVNVy1sT2p3R3kwcFZQMmVlZjVTTlNZRXVBX3pZT29sd1JtalQ1VlQ0d2J2ckwtNHZqamVkcS13ZTdocEdHd3BaWTA5d01PcVBZc0lPY2w5VzJRYW1EZ3c?oc=5",
-      "summary": "Samsung-Qualcomm 2nm Foundry Talks Hit Pricing Wall, Pushing Production to 2027 &nbsp;&nbsp; BigGo Finance",
-      "publishedAt": "2026-12-29T08:30:47.000Z",
-      "source": "BigGo Finance",
-      "category": "Foundry",
+      "title": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1gyd2syOGRta0x0OFJGWTRrdl8xczNqbFMyZEJyZmI4UjFORkI3X2VlaTA2WUxFNjlFbTdRaXpXTWNuYkZHNkVCdHZJRGdtNzlnMnpuYzVQb0N0RS1TVWl6WmhVT2hkTk9wSUllWUwybkNwY0gyOGVNdUlYZ1FiNnRlWklrS1daaWg4aGhBT3VRVmxfa3pCanRUNm5tazY4dXpfWHBvaG02cS1Sc3VkWUhONTNKS25XUFFQWW81MUJaRnpaUUE1elR3SHlFa3JrXzFVN2Z3?oc=5",
+      "summary": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers &nbsp;&nbsp; ET CIO SEA",
+      "publishedAt": "2026-12-29T12:45:00.000Z",
+      "source": "ET CIO SEA",
+      "category": "AI Hardware",
       "keywords": [
-        "foundry",
-        "qualcomm",
-        "samsung"
+        "chip",
+        "nvidia",
+        "ai chip"
       ],
       "importanceScore": 10,
       "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
       "title": "[News] Tencent Steps Up Enflame AI Chip Purchases, Eyes Supply Through 2028 as NVIDIA Access Narrows",
@@ -1482,20 +1639,21 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
-      "title": "Samsung and SK Hynix slide as a crack shows in 2027 memory demand",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbzlxTlR2OE5mS0RGSHFCbVlscVg4ZE13MEVKdWZSdHZrN2VTVnA1RUUtajdCQWNMb2thSWtha1ZrRWdGNnVzemNuNmZZeXZENjB0Y25fZzZzOHUzU3ZoY2hpaGpDTkREZE9HWlRPM1UzYm1IMC02WFFPSjRHaDdJaktZdC1wbTNkWWhadVJDU3pYTWdiX2xpRA?oc=5",
-      "summary": "Samsung and SK Hynix slide as a crack shows in 2027 memory demand &nbsp;&nbsp; Startup Fortune",
-      "publishedAt": "2026-12-28T08:55:41.000Z",
-      "source": "Startup Fortune",
-      "category": "Memory",
+      "title": "Nvidia reshuffles a key organization for testing its AI chips",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0MwbUJORzM1cUNiNVFFMjhad3VUZzA2OG14WTNTWmN4elo2d2QwRWVyRkxOZ3RmTnRZYlJ2d0h5MkdwakZCSW90YjE1OEVrcU9tQXp3bUk2ODhRVWZGakFCZ0tTLVZ4UjNiY2ZsZTl1eS04UDI2YjRHZnF2OC0tLWFqSm96VlplRWtKYTh4Q2tlcXEtYW1ackEydXVYOXdFN1E?oc=5",
+      "summary": "Nvidia reshuffles a key organization for testing its AI chips &nbsp;&nbsp; Business Insider",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "source": "Business Insider",
+      "category": "AI Hardware",
       "keywords": [
-        "sk hynix",
-        "samsung",
-        "memory"
+        "chip",
+        "chips",
+        "nvidia",
+        "ai chip"
       ],
       "importanceScore": 10,
       "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
       "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
@@ -1519,21 +1677,6 @@
       "summary": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations &nbsp;&nbsp; Yahoo Finance",
       "publishedAt": "2026-12-27T22:15:12.000Z",
       "source": "Yahoo Finance",
-      "category": "Policy and Supply Chain",
-      "keywords": [
-        "chip",
-        "export control"
-      ],
-      "importanceScore": 10,
-      "importance": "Medium",
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
-    },
-    {
-      "title": "Market accounts: Congress passes chip export controls; China weighs rare-earth response",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TU2JCeWVpamRmOG1iX1R0WHJmZnhFOWVBQmlrY0JUaGR4TWFNakNldzNRUnZlWW50cjB6RjhqaTRvR1dVSk5SUk5KbThVbU91TVE?oc=5",
-      "summary": "Market accounts: Congress passes chip export controls; China weighs rare-earth response &nbsp;&nbsp; Digg",
-      "publishedAt": "2026-12-27T11:16:35.000Z",
-      "source": "Digg",
       "category": "Policy and Supply Chain",
       "keywords": [
         "chip",
@@ -1579,7 +1722,7 @@
       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
       "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies &nbsp;&nbsp; Reuters",
-      "publishedAt": "2026-12-27T00:12:00.000Z",
+      "publishedAt": "2026-12-27T00:32:35.000Z",
       "source": "Reuters",
       "category": "AI Hardware",
       "keywords": [
@@ -1593,14 +1736,14 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDctNnRJaS1STHhJMTdrdjFJVlNtR0xXR3JMMmExV0xmZFpKbkhUYVV0cDdaa2tfeG1JaDc2ZTJfdHExSkJQUjdoeHpzU0tnczBNekZJRmo2Q2VOZjVnQTh4SGtVajJTNC1uQ3RRdDc0UmlLVXR6WWdQRlFDdWRtc3hwWnJUc1NP?oc=5",
-      "summary": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up &nbsp;&nbsp; digitimes",
-      "publishedAt": "2026-12-26T05:15:26.000Z",
-      "source": "digitimes",
+      "title": "Samsung Electronics stock targets HBM leadership, foundry turnaround",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlFGRlNUaFRjTHQ1dzNleVhfdE9PVHo5SGhuZ1d1Y2xnaHV1ZEJlTmdvU0FhdHhNRGpOSDRwSlFWUlRhVVlRcm1VMjk1YU05QVlSYy1NNEY1MnhsOXlpTlI0c0hKYkh2WjNnQlNzeUswZW5nQlJqdlowUEE0UXhGUkJNc2NFaUJhM0xMYjVoVFBoazIwdEJLcVNsc1hkOEQ2cUE4cktsdFpWOWJwUGNTazloRVZDcVBZc2lDWVo0OUVrbmNDQzhDd1d3?oc=5",
+      "summary": "Samsung Electronics stock targets HBM leadership, foundry turnaround &nbsp;&nbsp; AD HOC NEWS",
+      "publishedAt": "2026-12-25T15:52:16.000Z",
+      "source": "AD HOC NEWS",
       "category": "AI Hardware",
       "keywords": [
-        "sk hynix",
+        "foundry",
         "samsung",
         "hbm"
       ],
@@ -1625,6 +1768,37 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
+      "title": "South Korea's SK Hynix Spends Another 53.5 Billion Yuan on DUV Lithography Tools as Memory Giants' Capacity Race Heats Up",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15YXM2bGxoN0FPQlZLejRNMFBXMDVfYUozOVVQU3hmYjAtVUxLSkdqMktjR01oeG5zWlJEbWgtRGpNVDVfYmdualppM3k4WHpjb3NNcmhBWUhEblBpLXlVRGlXZVpNbzZ3azlYTzlFdlhBWlZUalE?oc=5",
+      "summary": "South Korea's SK Hynix Spends Another 53.5 Billion Yuan on DUV Lithography Tools as Memory Giants' Capacity Race Heats Up &nbsp;&nbsp; BigGo Finance",
+      "publishedAt": "2026-12-30T11:05:00.000Z",
+      "source": "BigGo Finance",
+      "category": "Equipment",
+      "keywords": [
+        "sk hynix",
+        "memory",
+        "lithography"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "SK Hynix Orders $6.94 Billion In Chipmaking Equipment",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzc1cjE4Tkl3bExnUDkycEJCNGxLbnUxaUUxb3o2eVhRbGlZMHREaUdjWXFMRXV1VGs1ZHRkMkphLXR3dFM3dmlnakJZQjJZNmowSTZUS3Zja1ZBWlk4M2puNlA0RjRGQkFhYUE1b0RaVm1fWDV4dEhJc2pYaFRyanU3QTRzaFk?oc=5",
+      "summary": "SK Hynix Orders $6.94 Billion In Chipmaking Equipment &nbsp;&nbsp; Finimize",
+      "publishedAt": "2026-12-30T10:38:08.000Z",
+      "source": "Finimize",
+      "category": "Memory",
+      "keywords": [
+        "chip",
+        "sk hynix"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "Equipment signals future capacity and technology-node progress."
+    },
+    {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUmhjRHh5T1cxX2FXUm9XZkJrSHNJOFJyNE0wUTJrN21JaGpWRThSRHMwODE5OXBhN0NJRUtCc3JiM1V0VE0zdW5sZl82UFR2RFNmQjVGckFwcU9NaWFQa3psd2NJMjZCbjBaTHBQWE1LbGttVE9HRm1mZ2ptQkFlR0RSNFhIbTlFd2FtaE4zYUpzMW8yLUtCam5SRWFVV0hzNTZkeTB5SkhpTWFiOWZTWXk1OVpybkdJMzQ5VUIzMlJnOUJwdmxsNHBGTDlEMVNkQ0wzb3NndXh2eFRldUh3eW52V3hIRDNJNHl1ZThnVkpOTXNJRi10OHlyRQ?oc=5",
       "summary": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 &nbsp;&nbsp; The Globe and Mail",
@@ -1641,31 +1815,32 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHgya2pTU0tpcFh3ejRJYkxIS1prQVI3WVczLV9RcFA1b215V09XbkwwM3NPOEk3ODMxT0RyejF6NVlseVdNeU9LTkFpM2hBTGtjdUJNclIwRmpHMkFPU3B2MUdhQVRXMTVQR2VMYjFTRVFlVlRaUTdrMzZaS0g4TWs3VWJqcDBoaWkzU0pzMDVLZTVnaGxiRUxxajdpRzY2cy04bW5uWlA4QVVnSnpiaDlnLVFrLTlYZ3lPQnBMUDZoWkU?oc=5",
-      "summary": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain &nbsp;&nbsp; TradingView",
-      "publishedAt": "2026-12-29T11:05:20.000Z",
-      "source": "TradingView",
-      "category": "Memory",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
+      "summary": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? &nbsp;&nbsp; Al Jazeera",
+      "publishedAt": "2026-12-29T13:51:47.000Z",
+      "source": "Al Jazeera",
+      "category": "AI Hardware",
       "keywords": [
-        "sk hynix",
-        "memory"
+        "chip",
+        "ai chip"
       ],
       "importanceScore": 9,
       "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory",
-      "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
-      "summary": "China's Moore Threads announced a gaming GPU that seeks to provide high-end gaming performance, although you can be sure it will be lapped up by AI inferencing users. The new MTT S180 features a dual-tile silicon with a combined FP32 performance of 57.6 TFL...",
-      "publishedAt": "2026-12-29T10:29:27.000Z",
-      "source": "TechPowerUp",
+      "title": "Intel’s Future “Coral Rapids” & “Iron Rapids” CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes “sHBM” Partnership",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORy1DdERSLVJsdDktNjFrbktDZERFMGJHWmx3M1lOSHE1NEp2T3AwWm9Bc0pDcko0ajFHTVdYX1F1ZnBRVDh1eFFxZnE1UmREM2RuYi1zb3R3OGtNTGp5NVNiX0dyLXh4T2lCRkRmS0JUYl9MNFpzOHo3UzFISUY4WNIBhgFBVV95cUxNY0xFTjBGUHp5SktjalQxbUJhUVctU1ZTY0NLLWVBMmNPaXBNN0kwb19SN1psY2JaM0p5ZEk4QmtKNTlGVlhlZ3ZwUFktZ3FkY3lWZ1RlVWZfZFJ5U2wyTVBSNC12OXQ4Q0pkaFQ2RFk4QzlDOF91enFDRTRIU2c0RUI1bWRJZw?oc=5",
+      "summary": "Intel’s Future “Coral Rapids” & “Iron Rapids” CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes “sHBM” Partnership &nbsp;&nbsp; Wccftech",
+      "publishedAt": "2026-12-29T10:27:29.000Z",
+      "source": "Wccftech",
       "category": "AI Hardware",
       "keywords": [
-        "silicon",
-        "memory",
-        "gpu"
+        "intel",
+        "sk hynix",
+        "dram",
+        "hbm"
       ],
       "importanceScore": 9,
       "importance": "Medium",
@@ -1750,41 +1925,11 @@
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-      "summary": "Trump will not sign China AI chip bill but will let it become law &nbsp;&nbsp; Reuters",
-      "publishedAt": "2026-12-28T16:35:10.000Z",
-      "source": "Reuters",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "ai chip"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
       "title": "SK Hynix begins HBM4E mass production for next-generation products",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldjc1RiX0ZFeERlVGVveG51RjQ0RnhsSVdXeHdzME82aFlkREVIWTNkcUlteVVCaVpKc1R1MlBTRDQ0cFJ6cXJnM2o5bGJWSHF4NUZQS2VST1hMUl9FTHJobkt2YTQzWU15d3pjcWN5T3I3SklfZlBjcTd0QW9CR1dEUi1JR0IyRlVBZUZ4TkoxX083NzBCY2FXYURqWlAzckNOTnJR?oc=5",
       "summary": "SK Hynix begins HBM4E mass production for next-generation products &nbsp;&nbsp; OC3D",
       "publishedAt": "2026-12-28T16:01:30.000Z",
       "source": "OC3D",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK hynix HBM4E is in mass production early, but at 32GB, not 48GB",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2xUWEl4RmluVkJST19NZlRzMkp6Nnp5NVplUW9ZNmRPRzRrVzV1dVN4amFzOFVJNjlaSjlqYi1mUWZabEt2N1lrRmF5VFk0Q3BQT3NFMm10RldxR0UzVVBQd2JzNmFqbEl2cWROdmF1aFBzbjByQWs3NWdja1JGOWdVbld2WFFITEtFU2hfUzdSekpCVEdlRnFFdzQ?oc=5",
-      "summary": "SK hynix HBM4E is in mass production early, but at 32GB, not 48GB &nbsp;&nbsp; The Tech Buzz",
-      "publishedAt": "2026-12-28T15:32:39.000Z",
-      "source": "The Tech Buzz",
       "category": "AI Hardware",
       "keywords": [
         "sk hynix",
@@ -1810,62 +1955,17 @@
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "SK hynix accelerates HBM4E mass production for AI ...",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjAzT1NUZGFNOHVTdXo2aTlYcGRteFhYa25UdDJwVXB4cmxtMkpVeGxVNHlVMWNtMWFvY21zVV9KNDFpYjg0NmhWd0JVdG0tN1dGQld1X3d6REpLdjNEZ1hpWi1jV0xDaG1JNVNSM3NENXBmal9oNFlnTDBHUldDREtRMnRRaXhGdWc?oc=5",
-      "summary": "SK hynix accelerates HBM4E mass production for AI ... &nbsp;&nbsp; eeNews Europe",
-      "publishedAt": "2026-12-28T14:20:17.000Z",
-      "source": "eeNews Europe",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Earlier than planned and smaller than expected: SK Hynix starts HBM4E production",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdU0ybE5sU3hwRGFkSDhjTUU4OXhrSkJzdWNXM0RBRy1lUW93Mlp1Z2JUQ3lleGRMTXdPY2g0SzNhVDdVeXpuc010LW1GdzgtQzBWbFI4YjNhRW8wdHBsQ0lRWEJkM2E2REhhVU1yYUtLcFpjeE5sSUE5dWZGY3JRWjljbDZ6X0RCSWJxZTl5S19mZ1czTlgwUmhyNVl5M2dUWW44RjJ6X2pvXzhodWVzMV9JY185dGZHRHl2VGo2Rlo0Zw?oc=5",
-      "summary": "Earlier than planned and smaller than expected: SK Hynix starts HBM4E production &nbsp;&nbsp; Notebookcheck",
-      "publishedAt": "2026-12-28T11:12:00.000Z",
-      "source": "Notebookcheck",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Early SK Hynix HBM4E looks like ‘commercial samples’, Omdia says",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XWEJkTlFCM0I1cGpLdG9PMGNCZ2hrTmY1c1lFR29LOUlNbnNwNUJZUjFmRDdBdWZGQnJ4djJiaW53LU9TajJQY1d6dm8wMWdZRmRSakVoTDBIeHJuLVU2NUZIZ25Va0tRZ2hpRUZPU3doQXE3?oc=5",
-      "summary": "Early SK Hynix HBM4E looks like ‘commercial samples’, Omdia says &nbsp;&nbsp; The Next Web",
-      "publishedAt": "2026-12-28T10:47:39.000Z",
-      "source": "The Next Web",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Intel Foundry Shake-Up: TSMC Proposes Shared Takeover with Chip Giants",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlZZYlNERDhBMFRDbDBMUFdwbHNuNUNxSEUzZ1JhaWN6TmZXZHBaZjUzVjVIYUdtOFZ0VWVUaXoxYmdkZlNjSkhibUoySVNwaU5sa0N4MXZDMkp6aWlwUDgyZW8xdm9PQV9lbnBrU2p0aTlFd0ozZjdHcjAtR2pRVzRLWHY5QnNTQjFSblp6OVVqdw?oc=5",
-      "summary": "Intel Foundry Shake-Up: TSMC Proposes Shared Takeover with Chip Giants &nbsp;&nbsp; TechRepublic",
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "source": "TechRepublic",
+      "title": "[News] Panel-Level Packaging May Accelerate in 2027 as TSMC Eyes CoPoS Tools; Samsung, Intel Advance Plans",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0hjTGlDVDlCTDRnS1V4M0UycmVmTVBnbDdGVlJDekVzMDJjck9lUnFDSkphVVNFSlVjQjRQbjlwOUhHTWR4STQ0Rks2MXJjZmowVWZ3VlM4ZS1ic3d5VnEtendpUGF6cWNuMzdDZXR6RXpmVlB0clhrRXNvVXRyaWFBNXFzSk1LaGpPb19uWUtwNGxITDVBSDdFZTZVZnVWX05zWTBXdDRBU1QwQWJqVk5TTjdNaUpyazJFVDQtVnBDLXFBT2lwTnh0ZVFnb1B0YldCZzlKVURnX3lURUtR?oc=5",
+      "summary": "[News] Panel-Level Packaging May Accelerate in 2027 as TSMC Eyes CoPoS Tools; Samsung, Intel Advance Plans &nbsp;&nbsp; TrendForce",
+      "publishedAt": "2026-12-28T10:46:05.000Z",
+      "source": "TrendForce",
       "category": "Foundry",
       "keywords": [
-        "chip",
-        "foundry",
         "tsmc",
-        "intel"
+        "intel",
+        "samsung",
+        "packaging"
       ],
       "importanceScore": 9,
       "importance": "Medium",
@@ -1889,6 +1989,21 @@
       "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     },
     {
+      "title": "China threatens retaliation as Trump lets AI chip curbs become law without signature",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV2VGRXBrWHpzeTVxQW9WSmo2ajRDM3I1Vk9DUU9yVEdJSXB5cGthMnowcE9DSHVzTVB6ZExTS0VvenhfZEpDN0pYVmw1cjJyRTIwOHktZmFHSGFJM2t5M1lkeHBJMmVnSTZSbUtZUzRwem1OcEFMRzlQVjBOaVlOSjlManRLc3RXaG04emV4aVFPWFVDSlZzSTJDNXpoTWpST2Z0TVVKT3Q2SmlKSldkQTJidndrN3VwRVlNbzc4TXp5WVJxTG1oOUFCVUxSZw?oc=5",
+      "summary": "China threatens retaliation as Trump lets AI chip curbs become law without signature &nbsp;&nbsp; Business Upturn",
+      "publishedAt": "2026-12-28T07:25:35.000Z",
+      "source": "Business Upturn",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "ai chip"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
       "title": "SK Hynix Begins Mass Production of 7th-Gen HBM4E",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5",
       "summary": "SK Hynix Begins Mass Production of 7th-Gen HBM4E &nbsp;&nbsp; 조선일보",
@@ -1897,22 +2012,6 @@
       "category": "AI Hardware",
       "keywords": [
         "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW1oTmR5WVE2SGJ1RWtVVGF3SGFScDg1d0RfWnZGRmVmdnJWVVZwQVYzTGZRb2Q3ckpyNnBsUnhpZGFpMFFsLThqeDhpREFyOHJvZEZVc3o4Vm0wb2o4bVRuR0dZZEVDeEszak5UVVVpeHdhYlh3SGdtalBkTWRXc3htREtuNTlNQlRqM0JXMjlpQVdjc3dxUUFJd3BMUDRhMW5j?oc=5",
-      "summary": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule &nbsp;&nbsp; Nasdaq",
-      "publishedAt": "2026-12-28T07:12:00.000Z",
-      "source": "Nasdaq",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "dram",
         "hbm"
       ],
       "importanceScore": 9,
@@ -1933,21 +2032,6 @@
       "importanceScore": 9,
       "importance": "Medium",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "China threatens retaliation over US AI chip export bill",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnowQW9sbFNtQUFQQUlfcnBwczhrYW5YV2NDbGhUaGpDeV91Y0tUNi04X1VfQkN0MGpBdFNKLW5Ba0oxajFCMlhHanU0N01UVlhmeXdVbzlWU3hxRTNTQUk2R2RQMkZZSTBWUjVQZWQ0eVZFM3l3cWJQNUZGRjdmd0hMbGVEaTJDVWJYYjIzNFlzUUZn0gGaAUFVX3lxTE9sRnpVdFpVNFRLRTRhdmJLWS1XcDBHRFFlVzRMYjhTamQxSjdXdXdaR0NSZ1c3ZlQtN3hGbXVQX2xiUHNONzBZcVBOVzI2M2czYUx6VDdCN3dCMzBocVZFSmp0dU1HMTE1X1RHTG1RZXB5WlRIb2p2UkpOdVFZQ0s4OTZBeURibzFYX2NISGhzUTFrc3F6R1BRVHc?oc=5",
-      "summary": "China threatens retaliation over US AI chip export bill &nbsp;&nbsp; NewsNation",
-      "publishedAt": "2026-12-28T05:03:03.000Z",
-      "source": "NewsNation",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "ai chip"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
       "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
@@ -1977,6 +2061,21 @@
       "importanceScore": 9,
       "importance": "Medium",
       "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
+    },
+    {
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "summary": "Trump will not sign China AI chip bill but will let it become law &nbsp;&nbsp; Reuters",
+      "publishedAt": "2026-12-27T21:41:50.000Z",
+      "source": "Reuters",
+      "category": "AI Hardware",
+      "keywords": [
+        "chip",
+        "ai chip"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
       "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
@@ -2010,42 +2109,11 @@
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMm5KRHdNUUJRRFc4N3ZUSnVOLTgtczd6Z3dHYklFVUptYy14WTFfVW5sc3dNNzRzZEI1RlBiYlRTWUgxa041VklaZDhjY2pGTVhCNTBfSm5zQ0FhM01KZDcyM25UWWtGYkdkaHp3NU9ES3o1MFl0MkxSTWV2dExlX2E4ODJFUzM5eEZQU3otVTVHWXRxTkdPalpxN3dLMFJtTVJWeG5ObjctV1ExeUp4WlNzdUxvVERPSDhtWmRoeDJ5c29tLS1NZkV6bFZQMjY1M1hMcXl0b3V5LXp6ZExleWdWdHN5cXhQUThTRGk5QmdrdWZmTXJPMFlfR0pKc3EtWWxsR2ZLVWlmTjZEVThyVUphNEZodTJIcEFRUEFnS0xoVV96ckJEZUVKTVBnek1zamJ2TEZkdU5kZTRMQUNjcTQwVkw3UnVRdnExc3lEVUx4UENGenBMN1piWTVZdUF0NVh3?oc=5",
-      "summary": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs &nbsp;&nbsp; Tom's Hardware",
-      "publishedAt": "2026-12-27T12:40:00.000Z",
-      "source": "Tom's Hardware",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "nvidia",
-        "ai accelerator"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
-      "title": "SK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmpzRGhsVDNuVlJDU0xKcWlMTXlIdGM2UzRmQlZXdFQ4V3RKc3FGdkdXc2N4RlcxRjFTeWk2ZEkwMDJ1S0p4bjVGZm1KTi10bWxTNkNDd0FwcXdrZUlvcVJoRFRRcWZkN0NIV3hyX25HbTVqblBYOEV6YVdFYUNKcXN3dUR6Ny1WdnhDRGtNeG82Zw?oc=5",
-      "summary": "SK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems &nbsp;&nbsp; Unite.AI",
-      "publishedAt": "2026-12-27T09:30:02.000Z",
-      "source": "Unite.AI",
-      "category": "AI Hardware",
-      "keywords": [
-        "sk hynix",
-        "hbm"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemVnQkRaS1pXUFZJSDF6ZVM0V2NpLTU1WjQxMGZXU0syMjEtUm5Dd2JHa2k3N0YzWHNpVFUtZU9uMi1BTnFLbzFOYlUzWjB6V1RVcUZqSHhONmV4ZDYxZ194M3duTkp2S19yZk9UcjFXdjZ3M3hpYVRYLXJMRllkTnBB?oc=5",
-      "summary": "Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats &nbsp;&nbsp; UkrMedia News",
-      "publishedAt": "2026-12-27T08:54:56.000Z",
-      "source": "UkrMedia News",
+      "title": "China threatens retaliation over US AI chip export bill",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnowQW9sbFNtQUFQQUlfcnBwczhrYW5YV2NDbGhUaGpDeV91Y0tUNi04X1VfQkN0MGpBdFNKLW5Ba0oxajFCMlhHanU0N01UVlhmeXdVbzlWU3hxRTNTQUk2R2RQMkZZSTBWUjVQZWQ0eVZFM3l3cWJQNUZGRjdmd0hMbGVEaTJDVWJYYjIzNFlzUUZn0gGaAUFVX3lxTE9sRnpVdFpVNFRLRTRhdmJLWS1XcDBHRFFlVzRMYjhTamQxSjdXdXdaR0NSZ1c3ZlQtN3hGbXVQX2xiUHNONzBZcVBOVzI2M2czYUx6VDdCN3dCMzBocVZFSmp0dU1HMTE1X1RHTG1RZXB5WlRIb2p2UkpOdVFZQ0s4OTZBeURibzFYX2NISGhzUTFrc3F6R1BRVHc?oc=5",
+      "summary": "China threatens retaliation over US AI chip export bill &nbsp;&nbsp; NewsNation",
+      "publishedAt": "2026-12-27T15:31:28.000Z",
+      "source": "NewsNation",
       "category": "AI Hardware",
       "keywords": [
         "chip",
@@ -2054,6 +2122,38 @@
       "importanceScore": 9,
       "importance": "Medium",
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTNKQUg0aE9kLWVTVWwtWlFJTE5FZ2NraHhDU19yUlpVTXNnekltdC1kRVlERjZkSDBYZ05zZXR5QTBaUUhLUWxpTngxZ2VDZE40a2RFNXRIRWxsVmVhVDF5LXhXa3pnb3JUdnY3YmpKR0pWR2EwWGdUWDlNeGY1RVp6TE1VZ9IBiwFBVV95cUxQSlR1ZWlia3VaNi13Y0loRTNEUGo4VHpUU285OTdLTUY0cXMyN3ZrVWl3RkNYajcybUNiRmtGb0lBdDVCOEdHS1FLbVBYTXgyU1JhRmMzZzhsLW5BZDl4Uk5XelpKdF85ckFnWURLN1F6Rnh5WF9mNEVzaDZyY1FhRkJTT1lmUktiZE9J?oc=5",
+      "summary": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency &nbsp;&nbsp; Wccftech",
+      "publishedAt": "2026-12-27T10:00:12.000Z",
+      "source": "Wccftech",
+      "category": "AI Hardware",
+      "keywords": [
+        "sk hynix",
+        "memory",
+        "hbm"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+    },
+    {
+      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
+      "summary": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early &nbsp;&nbsp; Bloomberg.com",
+      "publishedAt": "2026-12-27T09:13:02.000Z",
+      "source": "Bloomberg.com",
+      "category": "AI Hardware",
+      "keywords": [
+        "sk hynix",
+        "memory",
+        "hbm"
+      ],
+      "importanceScore": 9,
+      "importance": "Medium",
+      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
     },
     {
       "title": "SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges (UPDATED)",
@@ -2072,22 +2172,6 @@
       "importanceScore": 9,
       "importance": "Medium",
       "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
-    },
-    {
-      "title": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUDVfQXh2b3pSQ0lOQ2FQUVZqVzl6cWRsMlRPaERTWWtoaFpFMEUzY2pld2dWT3pWTk9EUDRKSlhueVZ3MHBNRjBpQ1p3N2xFamcxbDFRRkdlYzF6NFJtamJONDRzYmtu?oc=5",
-      "summary": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms &nbsp;&nbsp; International Business Times",
-      "publishedAt": "2026-12-26T04:06:47.000Z",
-      "source": "International Business Times",
-      "category": "Foundry",
-      "keywords": [
-        "chip",
-        "tsmc",
-        "export control"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
       "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
@@ -2122,77 +2206,24 @@
       "whyImportant": "Policy risk could change supply chains, margins, or China access."
     },
     {
-      "title": "Which Name Among These Five Chip Equipment and Foundry Stocks Has the Greatest Exposure to the Tool Curbs: Lam Research (NASDAQ:LRCX), Applied Materials (NASDAQ:AMAT), KLA (NASDAQ:KLAC), ASML Holding (NASDAQ:ASML) or Taiwan Sem",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNb3VaeFlZS2NtSTk0N01kaDRWdXRSamFVRTNnZUkySC12Sm5ieGlxdXEyQXI0dGZ5U3kzRU9kZmNZdnRqWUdCR2xDQWx4WUJtTTVRQ3JWTlBJZzBweUl0NEFsZUI5RGQtTHhLOWJfYXFHRW5mRTJTdVc1M2I4RTVXYWxvSU1XQnJCVlJXOGVJdW1ZT3JwbEZqUGJ6TXpFR1IxZUdzaUhybFQ3Qmt2emxmZXRLS2xmbGJVMzhqMlk2MFZHd1VmaVhSbWxKUnpyTHdCZ2xnSVNHOS1kdVFTRnJlY3c1UVJ6STlQQlFOdWt3Y0dEMmZvX1h3VVhfNTZfc25SaGdSMEVCclBPaTB0ZGFHMW0zRWo1WUh4NUl1R2F2dFZlTEc2eGdfTlhRQ3ZsdDRvUTBoRWJCRGE4TFFNX0ZtQnU1ajlNdm9jYTZDOG5DQ2NManNZRnBMNHMxa3Z5bDRGcUYyUFBNWTF0WDkzb2d4ak5QS1lpUklRdGxMWGZ6aXVFUQ?oc=5",
-      "summary": "Which Name Among These Five Chip Equipment and Foundry Stocks Has the Greatest Exposure to the Tool Curbs: Lam Research (NASDAQ:LRCX), Applied Materials (NASDAQ:AMAT), KLA (NASDAQ:KLAC), ASML Holding (NASDAQ:ASML) or Taiwan Sem &nbsp;&nbsp; Kalkine",
-      "publishedAt": "2026-12-23T13:02:00.000Z",
-      "source": "Kalkine",
+      "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
+      "url": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
+      "summary": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
+      "publishedAt": "2026-12-30T14:08:25.072Z",
+      "source": "Nikkei Asia Technology",
       "category": "Foundry",
       "keywords": [
-        "chip",
-        "foundry",
-        "asml",
-        "chip equipment"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
-    },
-    {
-      "title": "Which of These Top 5 Chip Equipment and Foundry Names Carries the Most Exposure to the Tool Curbs: Lam Research (NASDAQ:LRCX), Applied Materials (NASDAQ:AMAT), KLA (NASDAQ:KLAC), ASML Holding (NASDAQ:ASML) or Taiwan Semiconductor",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOX0dxcnRMQVhqVG5zdm93Nk9iXzU0Q1lGY2VZaEhfT1pwYUJaOHVGeW11WURUSWtJeVdUMEg0T2FoQWF6R1MtdEFNQmRKV1ZSUnlTUnV6aWNpbFlpOWQza1RJY1VxTURxaWZXNllIQ19CT3hrdTRsVndVNzdsM0pZMEdBNTFmejZ2SlJIcmdTZDkyUjhKdVNzRGFrZnhKamh2dEVFY3pYaG1qV2l0bFY3ei16YXo0ZWU1ZTJkM1N2OUFMWl9FeFFZOWFidTJ3U2pVUXpveVBhbmxqei1pdXkzOVlTMVVaTkQySVk0M0d0NjRsSWdnN3FBN3htVFFQOTk1X3Q4bVE3UlVIMDdVTEIydS0tMFRpQlZvQXVVTHhBLWhib1JBRjdZWmswQWI0S0s5VFpHYlZjMllkSnNhMGxEQ1NsdG5UUFlrOXpfLTBObTVqbmpIMHFJRVRtN2Z2VURnam9oc2FvZ3JRbkFKLWhzNG1B?oc=5",
-      "summary": "Which of These Top 5 Chip Equipment and Foundry Names Carries the Most Exposure to the Tool Curbs: Lam Research (NASDAQ:LRCX), Applied Materials (NASDAQ:AMAT), KLA (NASDAQ:KLAC), ASML Holding (NASDAQ:ASML) or Taiwan Semiconductor &nbsp;&nbsp; kalkine.ca",
-      "publishedAt": "2026-12-23T13:01:00.000Z",
-      "source": "kalkine.ca",
-      "category": "Foundry",
-      "keywords": [
-        "semiconductor",
-        "chip",
-        "foundry",
-        "asml",
-        "chip equipment"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
-    },
-    {
-      "title": "3 Semiconductor Stocks Facing Export Controls and AI Chip Demand հարց",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS0paVjNuamJBOWs0U3pxbmt5Q0F2SkRUYWo2NXdTN0hreXFHWkVrTnVER0Y5UzN1Wi1JRm1EQzk3cFh5SzhTVmJ4STFHYTVReHdVZVNUZDUydWJVWGJsUlZOekQ4Z25PVWFXTS1xajBLSDMzRnF3N1d0NzU3cUxTa29FX3MyaVpMazU2cjlBZE1XVEcxOXpzQzBrUDc4NVE0M1d1VXlMOEdLd3VtdFBIa04zNlg5LU1DZlV0UHpCQXFYSTRFY1FrbnZSVUNGVG9fT21vNTc1b09GQdIB3wFBVV95cUxPeVUxRWljNWkwbUUwd0FwT1psQ2JYRVhneXZ2Vjd1R2xHd2RZN3hTZzBndzROQWNzeEx6d3paRlNrX3hfZEZTYXlKTjUzM1RjMmhJbmM4LXhOblVvNGVTTy1tbW5UMnc5TU1adFRUc3I5Q1dhSllLZFVIbmR5ODl1NnBEbTk5X1F6SUdfbnhiU0NHbGlfbF9sMEc0YTAybUxlamEtMVUxanRveV9nOXp4R3ZWTjh3ZnN3VFoxNEY2Z0JSNVBWOUlLdlhOMFZWUURmUHAwdVV0VXFQVmxkdUt3?oc=5",
-      "summary": "3 Semiconductor Stocks Facing Export Controls and AI Chip Demand հարց &nbsp;&nbsp; Simply Wall St",
-      "publishedAt": "2026-12-23T08:10:15.000Z",
-      "source": "Simply Wall St",
-      "category": "AI Hardware",
-      "keywords": [
-        "semiconductor",
-        "chip",
-        "ai chip",
-        "export control"
-      ],
-      "importanceScore": 9,
-      "importance": "Medium",
-      "whyImportant": "Policy risk could change supply chains, margins, or China access."
-    },
-    {
-      "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\"",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11c0VtS0psTnkzdEdlUUtNRDJwV0NHS2h3aF9PazNoaS1CX19Xc0xIamZxRzhvNTZJd3JPbnBfbGY1Y1RrSnNxajVpenN2bGhEb3U0?oc=5",
-      "summary": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" &nbsp;&nbsp; eu.36kr.com",
-      "publishedAt": "2026-12-30T01:03:41.000Z",
-      "source": "eu.36kr.com",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "nvidia"
+        "tsmc"
       ],
       "importanceScore": 8,
       "importance": "Medium",
-      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
+      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
     },
     {
-      "title": "Moore Threads Shows Off Its Own DLSS Rival Called MTAGR",
-      "url": "https://www.techpowerup.com/356246/moore-threads-shows-off-its-own-dlss-rival-called-mtagr",
-      "summary": "Moore Threads just had its developer conference in Beijing on December 29, and alongside the new MTT S180 gaming card, the company also showed off MTAGR, its answer to NVIDIA's DLSS. It combines AI upscaling with frame generation and works on both Windows a...",
-      "publishedAt": "2026-12-29T23:58:31.000Z",
+      "title": "NVIDIA SLI Makes Unofficial Return with Dual GeForce RTX 5090 Configuration",
+      "url": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration",
+      "summary": "Most of today's PC DIY enthusiasts have long forgotten the era when installing multiple graphics cards was a way to nearly double game FPS using technologies like NVIDIA SLI. This was last possible with the RTX 30-Series \"Ampere,\" which featured an NVLink b...",
+      "publishedAt": "2026-12-30T13:13:32.000Z",
       "source": "TechPowerUp",
       "category": "AI Hardware",
       "keywords": [
@@ -2203,42 +2234,11 @@
       "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     },
     {
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-      "summary": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "publishedAt": "2026-12-29T20:49:42.000Z",
-      "source": "Tom's Hardware",
-      "category": "AI Hardware",
-      "keywords": [
-        "nvidia"
-      ],
-      "importanceScore": 8,
-      "importance": "Medium",
-      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
-    },
-    {
-      "title": "Did You Know Cerebras Built an AI Chip as Big as a Whole Silicon Wafer?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3NKQ2JyQ3Q2am4wT2xJV3RLR01vb2RkOGJadkowZkZ0QTRQMlRlS0NrdTFMT2xzRzE1T2lqcTIxWmhfQlFmeVQ4eHZHcTZXY1ctc1kydFg5aUVQUWJvTWdRdVVQX2M5Q1hjaFRFLWlzMXdPWmtYU0VlSFplSmdwWDBaWjQ1N1VZaTNhV190R21XMF9XSlc4?oc=5",
-      "summary": "Did You Know Cerebras Built an AI Chip as Big as a Whole Silicon Wafer? &nbsp;&nbsp; UrduPoint",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "source": "UrduPoint",
-      "category": "AI Hardware",
-      "keywords": [
-        "chip",
-        "silicon",
-        "wafer",
-        "ai chip"
-      ],
-      "importanceScore": 8,
-      "importance": "Medium",
-      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
-    },
-    {
-      "title": "(PR) LG Electronics to Unveil LG Gram Pro Lineup Led by 17-Inch AeroMinum Laptop at CES 2027",
-      "url": "https://www.techpowerup.com/356216/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-17-inch-aerominum-laptop-at-ces-2027",
-      "summary": "LG Electronics (LG) will unveil the 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 17-inch Aerominum laptop with RTX graphics, a new model with an NVIDIA GeForce RTX 5060 Laptop GPU. Combining expansive displays and exceptional portability...",
-      "publishedAt": "2026-12-29T10:19:30.000Z",
-      "source": "TechPowerUp",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+      "publishedAt": "2026-12-30T13:11:00.000Z",
+      "source": "The Register",
       "category": "AI Hardware",
       "keywords": [
         "nvidia",
@@ -2249,14 +2249,13 @@
       "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ2U2MXdjUzUzX25zTEZSWGJpU09ZRHM1dUwwOGJ2QTBpcXRFbWR3cENpTVhLenVzN25td3NFM0ozZWI5UFRxbmZJd0JxQlRWaWh5eDFmWWRnTHVpM1ZKelRkZHdERGN6czh2bFNHY0s0bVo2cGVWUkFiN1pDWWMzdzFJaHlHRUhxUXFLRTNQVnV4Ukw2dkVZY2NvamFLYUhPbjFyUGthdUFVT08tcWJQeXljVkNfU3l0Y0gtbC1ObU41ODVCTW4tZ2xQUV9pOU52WVFHYzhmODB2MERuM21wUElaaWNKY2ZOLVZFaDdyeG0?oc=5",
-      "summary": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit &nbsp;&nbsp; The Motley Fool",
-      "publishedAt": "2026-12-29T09:30:02.000Z",
-      "source": "The Motley Fool",
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "summary": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "source": "Tom's Hardware",
       "category": "AI Hardware",
       "keywords": [
-        "semiconductor",
         "nvidia"
       ],
       "importanceScore": 8,
@@ -2264,53 +2263,51 @@
       "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     },
     {
-      "title": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5",
-      "summary": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist &nbsp;&nbsp; Benzinga",
-      "publishedAt": "2026-12-29T05:20:31.000Z",
-      "source": "Benzinga",
-      "category": "Memory",
-      "keywords": [
-        "chip",
-        "chipmaker",
-        "micron",
-        "sk hynix",
-        "dram"
-      ],
-      "importanceScore": 8,
-      "importance": "Medium",
-      "whyImportant": "Memory story with potential read-through for semiconductor demand or supply."
-    },
-    {
-      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogene...",
-      "publishedAt": "2026-12-28T21:46:35.000Z",
-      "source": "Semiconductor Engineering",
+      "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaVR0b3FGalFqY1BwY1VOb0xUOEtSNFZYblkyRFVhR19CaFB4UDVCMHdWb0NRY1FtdUlzYmdKcWdXWVYtTHhHZW1EbV9SanZtd0U3WmtMMHVzRFY4Um1RVE1xb3ROU3JxRXg3QmpmUTdCMUxMaTVJRDBvd3ZTX0NvT05NcEVuSk81QVNkcGJEeFVsNEZHUlE?oc=5",
+      "summary": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout &nbsp;&nbsp; Yahoo Finance",
+      "publishedAt": "2026-12-30T11:09:06.000Z",
+      "source": "Yahoo Finance",
       "category": "AI Hardware",
       "keywords": [
-        "memory",
-        "hbm"
+        "chip",
+        "ai chip"
       ],
       "importanceScore": 8,
       "importance": "Medium",
-      "whyImportant": "AI memory supply is a key bottleneck for accelerator demand."
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
     },
     {
-      "title": "Trump: China Chip Bill “Is Not Necessary,” but He Won’t Veto It. SK hynix’s China Fabs Get No Reprieve",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHBscEFJRGlOS0xrTWs2VEVtdG1nRlg2S2NNNGpsNm54MG54V0xmb3pmU3MzTGc0WFdtNDlDZUx0dmdyWlplbUwyZTJOQzZIaE4zUkxpRTdzdi01OWxfdThWa3JyLVdHXzREVUJSYkVtOEltbEJIYy1BTXNIUVlmT2NBRUphUnEzb0pMdThFUkRGcVZQeXdnN2loY1ZoZTFSbmlzYlE3QW9OT29aOElpaWhlcGI1Y2NWTzRqWm5B?oc=5",
-      "summary": "Trump: China Chip Bill “Is Not Necessary,” but He Won’t Veto It. SK hynix’s China Fabs Get No Reprieve &nbsp;&nbsp; TIKR.com",
-      "publishedAt": "2026-12-28T16:35:39.000Z",
-      "source": "TIKR.com",
-      "category": "Foundry",
+      "title": "Oracle Secures $15.7B Broadcom Deal for OpenAI Chips",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnBWS013MHpFdHRMQ0doQVc0NTdYM1ViM09XNkczN1Q1SkVPLWF0N3BTcnV0SFVqRmRyVjFjQ1ktS1AtamU1ZV9WaUphbmpFNUZmSlBtUS05NFFfTUlSakJKZS1yMGtIWi1PVHIwVVhqZ1FkMWFOc1BNQ1Y4cmduT0pMMmJrRk1UNkdFSw?oc=5",
+      "summary": "Oracle Secures $15.7B Broadcom Deal for OpenAI Chips &nbsp;&nbsp; The Tech Buzz",
+      "publishedAt": "2026-12-30T06:58:38.000Z",
+      "source": "The Tech Buzz",
+      "category": "AI Hardware",
       "keywords": [
         "chip",
-        "fab",
-        "sk hynix"
+        "chips",
+        "broadcom",
+        "ai chip"
       ],
       "importanceScore": 8,
       "importance": "Medium",
-      "whyImportant": "Foundry capacity and process leadership affect the whole chip stack."
+      "whyImportant": "AI hardware demand is driving semiconductor revenue mix and capex."
+    },
+    {
+      "title": "Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWNXRjFaU0tkaTNMTENaUGFlWXptR1RhVm1Qc1RkeHB6LW1lbG9kNEdMQUVicU93TkJuaU1DbVY0UGpRblR0d19XVDlUMlpyNllUa3NWOEdJX3Rma3ZTVENnR2xyNFpmZEdQR25tY0pnRGZXVWxFcDVfZXJvcDJybG53bnRlUnFhNDkzSW5uTlVRNncxNlBweUhjRWtNbG1pY09jZndiblQ3SEpiUXR5bw?oc=5",
+      "summary": "Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI &nbsp;&nbsp; digitimes",
+      "publishedAt": "2026-12-30T03:35:46.000Z",
+      "source": "digitimes",
+      "category": "AI Hardware",
+      "keywords": [
+        "silicon",
+        "nvidia"
+      ],
+      "importanceScore": 8,
+      "importance": "Medium",
+      "whyImportant": "AI Hardware story with potential read-through for semiconductor demand or supply."
     }
   ]
 }
